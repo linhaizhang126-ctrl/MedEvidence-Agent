@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>医学文献证据工作台</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+{% macro token() %}<input type="hidden" name="token" value="{{ session.token }}">{% endmacro %}
+<header class="top"><div class="shell top-inner">
+  <a href="{{ url_for('home') }}" class="brand">医学文献证据工作台</a>
+  <a href="{{ url_for('evaluation') }}">系统评测</a> <a href="/evaluation/v3">V3 评测中心</a> {% if run %}<a href="{{ url_for('home') }}">新建任务</a>{% endif %}
+</div></header>
+<main class="shell">
+  {% for message in get_flashed_messages() %}<div class="notice" role="status">{{ message }}</div>{% endfor %}
+  {% if not run %}
+  <section class="hero">
+    <h1>从检索式到证据表</h1>
+    <p>确认文献筛选范围，逐条核对摘要依据，完成人工复核后导出。</p>
+    {% if release.a and release.b %}<p>独立文献 <strong>{{release.papers}}</strong> · 正式筛选 <strong>{{release.trials}}</strong> 次 · 相比直接调用模型，B 组召回率提升 <strong>{{'%.1f'|format((release.b.recall-release.a.recall)*100)}}</strong> 个百分点</p>{% endif %}
+    {% if real_example %}<a class="button" href="{{url_for('run_detail',run_id=real_example.id)}}">查看已成功执行的真实任务 · {{real_example.rows|length}} 篇</a>{% else %}<a href="/evaluation/v3">查看公开的真实历史评测</a>{% endif %}
+  </section>
+  <div class="two">
+    <section class="panel">
+      <h2>离线示例</h2>
+      <p>{{ demo_scope }}</p>
+      <p class="muted">3 条合成文献。可体验检索后中断、继续初筛和人工复核，无需模型密钥。</p>
+      <form action="{{ url_for('create_run') }}" method="post">
+        {{ token() }}<input type="hidden" name="mode" value="demo">
+        <button>打开离线示例</button> <button class="secondary" name="fault_demo" value="yes">演示故障恢复</button>
+      </form>
+    </section>
+    <section class="panel">
+      <h2>PubMed 实时任务</h2>
+      <p class="muted">默认验收模型为百炼 Qwen Plus。用 run-live.cmd 确认预算并运行，然后按终端给出的任务链接在这里复核。</p>
+      <p class="muted"><a href="https://www.ncbi.nlm.nih.gov/home/about/policies/">NCBI 使用政策与版权说明</a></p>
+      {% if not live_ready %}<p class="muted">双击 setup-config.cmd 填写百炼配置后刷新页面。</p>{% endif %}
+      <form action="{{ url_for('create_run') }}" method="post">
+        {{ token() }}<input type="hidden" name="mode" value="live">
+        <label>科研问题<input id="question" name="question" maxlength="1000"></label>
+        <script src="{{ url_for('static',filename='query.js') }}" defer></script><button type="button" onclick="proposeQuery()">根据问题生成候选式</button>
+        <label>文献上限<input type="number" name="limit" min="1" max="100" value="6"></label>
+        <label for="query">PubMed 检索式</label>
+        <textarea id="query" name="query" rows="2" maxlength="1000" required {% if not live_ready %}disabled{% endif %}>{{ demo_query }}</textarea>
+        <details><summary>年份与研究设计</summary>
+        <label>开始年份<input id="year-start" type="number" min="1800" max="2100"></label><label>结束年份<input id="year-end" type="number" min="1800" max="2100"></label>
+        <label>设计<select id="study-type"><option value="">全部</option><option value="Randomized Controlled Trial">随机对照试验</option><option value="Systematic Review">系统综述</option></select></label>
+        <button type="button" onclick="const q=document.querySelector('#query'),a=Number(document.querySelector('#year-start').value),b=Number(document.querySelector('#year-end').value),t=document.querySelector('#study-type').value;if(!q.value.trim()||((a||b)&&!(a>=1800&&a<=b&&b<=2100)))return alert('请先填写检索式，并确认起止年份');if(a||t)q.value='('+q.value+')'+(a?' AND '+a+':'+b+'[dp]':'')+(t?' AND '+t+'[pt]':'')">将条件加入实际检索式</button></details>
+        <label for="scope">纳入范围</label>
+        <textarea id="scope" name="scope" rows="2" maxlength="1000" required {% if not live_ready %}disabled{% endif %}>{{ demo_scope }}</textarea>
+        <button {% if not live_ready %}disabled{% endif %}>创建实时任务</button>
+      </form>
+    </section>
+  </div>
+  {% else %}
+  <section class="hero">
+    <p class="muted source">{{ '合成数据 · 离线演示' if run.mode == 'demo' else 'PubMed · 实时检索' }}</p>
+    <h1>{{ '运动干预文献筛选' if run.mode == 'demo' else '医学文献筛选' }}</h1>
+    {% if run.question %}<p>科研问题 · {{run.question}}</p>{% endif %}<p>{{ run.scope }}</p>
+  </section>
+  <ol class="steps" aria-label="任务进度">
+    {% for stage, label in [('draft', '检索范围'), ('retrieved', '来源记录'), ('review', '人工复核'), ('complete', '导出')] %}
+      <li {% if stage == run.stage %}aria-current="step"{% endif %}>{{ label }}</li>
+    {% endfor %}
+  </ol>
+  <section class="panel">
+    <h2>检索记录</h2>
+    <code class="query">{{ run.query }}</code>
+    {% if run.records %}<p>已处理 {{run.rows|length}} / {{run.records|length}} 篇 · 纳入 {{run.rows|selectattr("decision","equalto","include")|list|length}} · 排除 {{run.rows|selectattr("decision","equalto","exclude")|list|length}} · 待定 {{run.rows|selectattr("decision","equalto","uncertain")|list|length}} · 当前失败 {{(run.paper_errors or {})|length}}</p>{% endif %}
+    {% if run.stage == 'draft' or run.stage == 'retrieved' %}
+    {% if run.stage == 'retrieved' %}<p>已保存 {{ run.records|length }} 条来源记录。</p>{% endif %}
+    <form class="actions" action="{{ url_for('execute', run_id=run.id) }}" method="post">
+      {{ token() }}
+      {% if run.mode == 'live' %}<label><input type="checkbox" name="approve_cost" value="yes" required>确认本次初筛预算上限 ¥2</label>{% endif %}
+      {% if run.independent and run.records %}<label>执行范围<select name="pmid"><option value="">全部未完成文献</option>{% for r in run.records if r.id not in run.rows|map(attribute='id')|list %}<option value="{{r.id}}">仅 PMID {{r.id}}</option>{% endfor %}</select></label>{% endif %}
+      <button>{{ '确认范围并运行'  if run.stage == 'draft' else '继续初筛' }}</button>
+      {% if run.mode == 'demo' and run.stage == 'draft' %}
+      <button class="secondary" name="interrupt" value="yes">受控故障演示 · 模拟检索后中断</button>
+      {% endif %}
+    </form>
+    {% endif %}
+  </section>
+  {% if run.stage in ['review', 'complete'] %}
+  <section class="panel evidence">
+    <div class="section-title">
+      <div><h2>证据表</h2><p class="muted">{{ run.rows|length }} 条记录 · 展开查看用于判断的来源片段</p></div>
+      {% if run.stage == 'complete' %}<a class="button" href="{{ url_for('download', run_id=run.id) }}">导出 CSV</a> <a href="{{url_for('report',run_id=run.id,fmt='json')}}">JSON</a> <a href="{{url_for('report',run_id=run.id,fmt='md')}}">科研报告</a>{% endif %}
+    </div>
+    <form action="{{ url_for('review', run_id=run.id) }}" method="post"><input type="hidden" name="review_version" value="{{ run.review_version or 0 }}">
+      {{ token() }}
+      {% if not run.rows %}<p>本次检索没有返回记录。</p>{% endif %}
+      {% for row in run.rows %}
+      <article class="record">
+        <div class="record-main">
+          <p class="muted source">
+            {% if row.url %}<a href="{{ row.url }}" target="_blank" rel="noopener noreferrer">PMID {{ row.id }}</a>
+            {% else %}{{ row.id }} · 合成示例{% endif %}
+          </p>
+          <h3>{{ row.title }}</h3>
+          <p><span class="badge {{ row.decision }}">{{ decisions[row.decision] }}</span> {{ row.reason }}</p>
+          <details>
+            <summary>查看来源片段</summary>{% if row.ai_status == 'failed' %}<p>自动初筛失败，尚无已验证引用。</p>{% endif %}
+            {% for item in row.evidence %}<blockquote><strong>{{ item.label }}</strong><br>{{ item.text }}</blockquote>
+            {% else %}<p>当前记录没有可引用摘要。</p>{% endfor %}
+          </details><details><summary>查看完整保存摘要</summary>{% for p in row.passages %}<p>[{{loop.index0}}] {% if loop.index0 in row.passage_indices %}<mark>{{p.text}}</mark>{% else %}{{p.text}}{% endif %}</p>{% else %}<p>来源缺少摘要</p>{% endfor %}</details>
+        </div>
+        {% if row.v3_events %}<details><summary>模型初次判断与复核过程</summary><pre>{{row.v3_events|tojson(indent=2)}}</pre></details>{% endif %}
+        <div class="final-choice">
+          {% if run.stage == 'review' %}
+          <label for="decision-{{ row.id }}">复核结论</label>
+          <select id="decision-{{ row.id }}" name="decision-{{ row.id }}">
+            {% for value, label in decisions.items() %}<option value="{{ value }}"{% if value == (row.reviewed_decision or row.decision) %} selected{% endif %}>{{ label }}</option>{% endfor %}
+          </select><label>复核理由<textarea name="reason-{{row.id}}" maxlength="1000">{{row.reviewed_reason or row.reason}}</textarea></label>
+          <label>备注<textarea name="note-{{row.id}}" maxlength="1000">{{row.review_note}}</textarea></label><button name="save_pmid" value="{{row.id}}">保存本篇复核</button>
+          {% else %}<p class="muted">复核结论</p><p>{{row.reviewed_reason}} {{row.review_note}} {{row.reviewed_at}}</p><span class="badge {{ row.reviewed_decision }}">{{ decisions[row.reviewed_decision] }}</span>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+      {% if run.stage == 'review' %}<button class="review-button">确认复核并开放导出</button>{% endif %}
+    </form>
+  </section>
+  {% endif %}
+  <section class="panel">
+    {% if run.independent and run.stage == 'retrieved' %}<p>已完成 {{run.rows|length}} / {{run.records|length}} 篇</p>
+    <ul>{% for paper in run.records %}<li>PMID {{paper.id}} · {% if paper.id in run.rows|map(attribute='id')|list %}初筛已保存{% elif paper.id in (run.paper_errors or {}) %}待重试 · {{run.paper_errors[paper.id]}}<form method="post" action="{{url_for('execute',run_id=run.id)}}">{{token()}}<button name="manual_pmid" value="{{paper.id}}">转人工核对原文</button></form>{% else %}待初筛{% endif %}</li>{% endfor %}</ul><form method="post" action="{{url_for('pause',run_id=run.id)}}">{{token()}}<button>在下一篇前暂停</button></form>{% endif %}
+    <h2>运行记录</h2>
+    <ol class="events">{% for event in run.events %}<li>{{ event.note }}<small>{{ event.created }} UTC</small></li>{% endfor %}</ol>
+  </section>
+  {% if trace_events %}
+  <section class="panel">
+    <h2>执行追踪</h2>
+    {% if trace_events[0].model %}<p class="muted">当前任务模型 {{ trace_events[0].model }}</p>{% endif %}
+    <p class="muted">离线示例没有模型用量。实际模型回传的 Token 和估算费用显示在响应事件中。</p>
+    <details><summary>展开 {{ trace_events|length }} 条执行事件</summary>
+      <ol class="events">
+      {% for event in trace_events %}
+        <li>{{ event.event }}{% if event.tool %} · {{ event.tool }}{% endif %}
+          {% if event.model_call %} · 调用 {{ event.model_call }}{% endif %}
+          {% if 'input_tokens' in event %} · 输入 {{ event.input_tokens if event.input_tokens is not none else '未知' }}
+            / 输出 {{ event.output_tokens if event.output_tokens is not none else '未知' }}{% endif %}
+          {% if event.estimated_cost_cny is defined and event.estimated_cost_cny is not none %}
+            · 累计估算 ¥{{ '%.6f'|format(event.estimated_cost_cny) }}{% endif %}
+          <small>{{ event.created }}{% if event.duration_ms is defined %} · {{ event.duration_ms }} ms{% endif %}
+            {% if event.budget_rule %} · {{ event.budget_rule }}{% endif %}
+            {% if event.http_status %} · HTTP {{ event.http_status }}{% endif %}
+            {% if event.safe_error_message %} · {{ event.safe_error_message }}{% endif %}
+            {% if event.request_id %} · 请求 ID {{ event.request_id }}{% endif %}
+            {% if event.error_type %} · {{ event.error_type }}{% endif %}</small>
+        </li>
+      {% endfor %}
+      </ol>
+    </details>
+  </section>
+  {% endif %}
+  {% endif %}
+  {% if recent %}
+  <section class="panel">
+    <h2>最近任务</h2>
+    <ul class="recent">{% for item in recent %}
+      <li><a href="{{ url_for('run_detail', run_id=item.id) }}">{{ '离线示例' if item.mode == 'demo' else 'PubMed 任务' }} · {{ item.id[:8] }}</a><span>{{ stages[item.stage] }}</span></li>
+    {% endfor %}</ul>
+  </section>
+  {% endif %}
+</main>
+</body>
+</html>

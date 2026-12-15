@@ -1,0 +1,322 @@
+[
+  {
+    "id": "bp-43148590",
+    "pmid": "43148590",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+    "source_hash": "5ff87c7cb817bebd634a5385913afa1ce26cbdc4fad2acc2bd8adb7b6c6ee699"
+  },
+  {
+    "id": "bp-43141626",
+    "pmid": "43141626",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141626/",
+    "source_hash": "0a0a33a50193d27cdc9069a9a1adaa650cc79bbd99ba1397580ac622fcc931de"
+  },
+  {
+    "id": "bp-43141010",
+    "pmid": "43141010",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141010/",
+    "source_hash": "334520fc083aa988ec7ddfec35d9903fc653b1c1b39cf0205cb9985de760d18d"
+  },
+  {
+    "id": "bp-43139845",
+    "pmid": "43139845",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139845/",
+    "source_hash": "cbded1a13f6fce2b6e003ca8e2df917952819df210ea2b739ce6bba94c77c81e"
+  },
+  {
+    "id": "bp-43139414",
+    "pmid": "43139414",
+    "reference_label": "uncertain",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139414/",
+    "source_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "id": "bp-43139011",
+    "pmid": "43139011",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139011/",
+    "source_hash": "2d11635aac5271658460ad272d23f90b9790b006f605456f8b36e5401d385ffc"
+  },
+  {
+    "id": "bp-43137697",
+    "pmid": "43137697",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137697/",
+    "source_hash": "4dea5ff6bd30dc8c421e389f12ba26c29ef807841c4f4cc069b6cacd5f4f65b1"
+  },
+  {
+    "id": "bp-43135277",
+    "pmid": "43135277",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135277/",
+    "source_hash": "8e7e3376df83ae9d9f183952b4291f015d539ff3bb4f5ef41b351e9b0fd35827"
+  },
+  {
+    "id": "bp-43135103",
+    "pmid": "43135103",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135103/",
+    "source_hash": "924b884ded0aa9027a85a6b4124834fe05d8204f9cb1bd8cf9bf24173e7993dc"
+  },
+  {
+    "id": "bp-43134960",
+    "pmid": "43134960",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134960/",
+    "source_hash": "706dd775486c766df5763a1ba647ce8ff408432398c74215fe5114b0b516640a"
+  },
+  {
+    "id": "bp-43134158",
+    "pmid": "43134158",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134158/",
+    "source_hash": "7b4c305fd29d6e03114f35f68cc4d67ab78d3a6fe8fef1aaecb7697e3c1319d5"
+  },
+  {
+    "id": "bp-43133537",
+    "pmid": "43133537",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133537/",
+    "source_hash": "c15f44837d55c1cfb115eb60fe485a542580e2c1460ca9df8520bdd1dbe543ff"
+  },
+  {
+    "id": "bp-43129458",
+    "pmid": "43129458",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129458/",
+    "source_hash": "97d65c1a7c13e4e2d674009cca17eeb8606ebe121c7a7bff0aa3eedb055e60e7"
+  },
+  {
+    "id": "bp-43127690",
+    "pmid": "43127690",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127690/",
+    "source_hash": "14bf50c5e93f8c02558e41e8e7b7087d3eb2cd0303382361d35d230c47fa6f42"
+  },
+  {
+    "id": "bp-43127449",
+    "pmid": "43127449",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127449/",
+    "source_hash": "607d66bc3d4f58805a025a8cc3d5039f0aa63c833cc30ee096fd1c375f75ac1b"
+  },
+  {
+    "id": "bp-43126930",
+    "pmid": "43126930",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126930/",
+    "source_hash": "c78268d4dec94fa47079093520811e279574da807baab464c46fe32312a8c983"
+  },
+  {
+    "id": "bp-43123538",
+    "pmid": "43123538",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123538/",
+    "source_hash": "fb954eb22f116c04be6a715f7f9532da5ff302b51e7ac289737d8c9baee7f125"
+  },
+  {
+    "id": "bp-43115272",
+    "pmid": "43115272",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115272/",
+    "source_hash": "a89b5842cf989ec60d32f4eec00c503d1ce25da44ac601a56a13d464888cd3db"
+  },
+  {
+    "id": "bp-43109217",
+    "pmid": "43109217",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109217/",
+    "source_hash": "e30de5dd43e62d943bbc37fdee373d315b3111a428b29da42ed2ea8d00783e44"
+  },
+  {
+    "id": "bp-43107449",
+    "pmid": "43107449",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107449/",
+    "source_hash": "e0ee74327072f8d8c417a3835f51a63567d1b6b856f86cf3112132d5508b48f9"
+  },
+  {
+    "id": "diabetes-43148138",
+    "pmid": "43148138",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148138/",
+    "source_hash": "9f00cc62dc8c916399bb1ff6a5965170b0ce6aac041851bb48ee0a11fae5cebb"
+  },
+  {
+    "id": "diabetes-43142096",
+    "pmid": "43142096",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142096/",
+    "source_hash": "9ef751b44c56c2ac6cb79927d3955eb52f2c571a1ce20d10276e0a758f0fb0af"
+  },
+  {
+    "id": "diabetes-43141579",
+    "pmid": "43141579",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141579/",
+    "source_hash": "0ec74d39563a5eb60fd1c44c582f517eb9fa498d6e6479468ae1e96421a6faba"
+  },
+  {
+    "id": "diabetes-43139724",
+    "pmid": "43139724",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139724/",
+    "source_hash": "efe9099c8b2b1f638ebc0eda0d0c181097143ef5b429d15f106df1194bff61a4"
+  },
+  {
+    "id": "diabetes-43138251",
+    "pmid": "43138251",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138251/",
+    "source_hash": "3e555611a5b753c3b4c0679cea94dbc517b061d954a51f9559b915b478f302cd"
+  },
+  {
+    "id": "diabetes-43112096",
+    "pmid": "43112096",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112096/",
+    "source_hash": "a7d64c9091e0ccba343233c18f4059fe28708fefe145676e79984cdd80b62d01"
+  },
+  {
+    "id": "diabetes-43111897",
+    "pmid": "43111897",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111897/",
+    "source_hash": "39dfe8e85a813396ca0405f1045f8b7e65fce5db3c073a4850e0db2ea626b65d"
+  },
+  {
+    "id": "diabetes-43100035",
+    "pmid": "43100035",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100035/",
+    "source_hash": "3d710de71f1630c01e81138b81750ac078889512016392d61575e7db95689e6e"
+  },
+  {
+    "id": "diabetes-43092857",
+    "pmid": "43092857",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092857/",
+    "source_hash": "064c2f59e52b9be57ae3c21230af02e6e4bd4704c5517b0924e0a626a704cca5"
+  },
+  {
+    "id": "diabetes-43088758",
+    "pmid": "43088758",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43088758/",
+    "source_hash": "b1076b7c98359b22217ee5a930a0b2b16dcc02c4e9979f767f71acbb1ac23f30"
+  },
+  {
+    "id": "diabetes-43075328",
+    "pmid": "43075328",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43075328/",
+    "source_hash": "6050de81294e39e7608f1b7b43a7b44d5031d95e3ba26926d3f632d866b102dd"
+  },
+  {
+    "id": "diabetes-43069803",
+    "pmid": "43069803",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43069803/",
+    "source_hash": "c010315722681f775ca8d087fec66bc990195b4858b88360f1e1262ba37cedb1"
+  },
+  {
+    "id": "diabetes-43067937",
+    "pmid": "43067937",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43067937/",
+    "source_hash": "f87e9bf12b6f39f0b093dedb47ce64a8e4ccefe20998b6c8db256f8ad1cb212e"
+  },
+  {
+    "id": "diabetes-43036291",
+    "pmid": "43036291",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036291/",
+    "source_hash": "2b3965b993a2ed3e90656df865ea0f2af9ac99e905a096f5d6a1afd2d3881520"
+  },
+  {
+    "id": "diabetes-43008599",
+    "pmid": "43008599",
+    "reference_label": "uncertain",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43008599/",
+    "source_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "id": "diabetes-42995270",
+    "pmid": "42995270",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42995270/",
+    "source_hash": "53833e27cbe10999ed2dd0230ff05d20adb5116378f30c5058bb608efa8f34ba"
+  },
+  {
+    "id": "diabetes-42986000",
+    "pmid": "42986000",
+    "reference_label": "include",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42986000/",
+    "source_hash": "02cd9a0391ec96e0e08537ad66285c8c1074a0a0fd62fdabb271c525440651d4"
+  },
+  {
+    "id": "diabetes-42973264",
+    "pmid": "42973264",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42973264/",
+    "source_hash": "9394f228363998121567b18ad568e853257bf3c12b315c162ac9fdd0ae8d7078"
+  },
+  {
+    "id": "diabetes-42963201",
+    "pmid": "42963201",
+    "reference_label": "exclude",
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42963201/",
+    "source_hash": "152240e1df6c1ec8f60070eb413f2d32dd21bc0c05c3af6a45288f2b9ea5cf04"
+  },
+  {
+    "id": "diabetes-42954440",
+    "pmid": "42954440",
+    "reference_label": null,
+    "human_confirmed": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42954440/",
+    "source_hash": "fbfaf7da1ac6b2acc577b5f27a48e2a61b920cca6da54390e484734fbb8a14d9"
+  }
+]

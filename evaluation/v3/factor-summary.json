@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "1024",
+    "n": 20,
+    "first_parsed": 19,
+    "first_valid": 19,
+    "valid_after_repair": 20
+  },
+  {
+    "variant": "both",
+    "n": 20,
+    "first_parsed": 19,
+    "first_valid": 19,
+    "valid_after_repair": 20
+  },
+  {
+    "variant": "chinese",
+    "n": 20,
+    "first_parsed": 7,
+    "first_valid": 7,
+    "valid_after_repair": 7
+  },
+  {
+    "variant": "flat",
+    "n": 20,
+    "first_parsed": 20,
+    "first_valid": 20,
+    "valid_after_repair": 20
+  },
+  {
+    "variant": "free",
+    "n": 20,
+    "first_parsed": 10,
+    "first_valid": 10,
+    "valid_after_repair": 20
+  },
+  {
+    "variant": "reference",
+    "n": 20,
+    "first_parsed": 17,
+    "first_valid": 17,
+    "valid_after_repair": 20
+  }
+]

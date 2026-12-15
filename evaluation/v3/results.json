@@ -1,0 +1,5472 @@
+{
+  "groups": [
+    {
+      "phase": "context",
+      "mode": "context_minimal",
+      "n": 20,
+      "accuracy": 0.95,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231,
+      "coverage": 1.0,
+      "retained": 0.8571428571428571,
+      "false_exclusion": 0.14285714285714285,
+      "review": 0.0,
+      "review_n": 0,
+      "safe_exclusions": 13,
+      "safe_exclusion_fraction": 0.65,
+      "counts": {
+        "exclude": 14,
+        "include": 6
+      },
+      "matrix": {
+        "include": {
+          "include": 6,
+          "exclude": 1
+        },
+        "exclude": {
+          "exclude": 13
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.0567488,
+      "per_document": 0.00283744,
+      "mean_seconds": 3.042125450001913,
+      "p95_seconds": 4.066778500011424,
+      "topics": {
+        "CD007427": {
+          "n": 4,
+          "accuracy": 0.75,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 3,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0128944,
+          "per_document": 0.0032236,
+          "mean_seconds": 3.169752325004083,
+          "p95_seconds": 4.066778500011424
+        },
+        "CD008054": {
+          "n": 6,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "include": 2,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.015291599999999999,
+          "per_document": 0.0025486,
+          "mean_seconds": 2.9058675166694834,
+          "p95_seconds": 3.1344605999765918
+        },
+        "CD008081": {
+          "n": 2,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0090284,
+          "per_document": 0.0045142,
+          "mean_seconds": 4.033782250000513,
+          "p95_seconds": 4.3661665999970865
+        },
+        "CD008122": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "include": 3,
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.011878,
+          "per_document": 0.0023756,
+          "mean_seconds": 2.766056360001676,
+          "p95_seconds": 2.9942698999948334
+        },
+        "CD008587": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0076564,
+          "per_document": 0.0025521333333333334,
+          "mean_seconds": 2.9434827666652077,
+          "p95_seconds": 2.986773299984634
+        }
+      },
+      "natural": {
+        "n": 7,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 1.0,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 6,
+        "safe_exclusion_fraction": 0.8571428571428571,
+        "counts": {
+          "exclude": 6,
+          "include": 1
+        },
+        "matrix": {
+          "include": {
+            "include": 1
+          },
+          "exclude": {
+            "exclude": 6
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.0209192,
+        "per_document": 0.0029884571428571427,
+        "mean_seconds": 3.193443599996889,
+        "p95_seconds": 4.066778500011424
+      },
+      "references": 57,
+      "located": 57,
+      "initial_valid": 20,
+      "initial_json_valid": 20,
+      "submissions": 20,
+      "valid_json": 20,
+      "validated": 20
+    },
+    {
+      "phase": "dev",
+      "mode": "C2",
+      "n": 13,
+      "accuracy": 0.9230769230769231,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "coverage": 0.9230769230769231,
+      "retained": 1.0,
+      "false_exclusion": 0.0,
+      "review": 0.07692307692307693,
+      "review_n": 1,
+      "safe_exclusions": 9,
+      "safe_exclusion_fraction": 0.6923076923076923,
+      "counts": {
+        "exclude": 9,
+        "include": 3,
+        "failed": 1
+      },
+      "matrix": {
+        "include": {
+          "include": 3,
+          "failed": 1
+        },
+        "exclude": {
+          "exclude": 9
+        }
+      },
+      "failures": 0.07692307692307693,
+      "known_cost": 0.035056,
+      "per_document": 0.0026966153846153845,
+      "mean_seconds": 3.2043006916719605,
+      "p95_seconds": 4.086520400014706,
+      "topics": {
+        "CD007427": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 2,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.009696,
+          "per_document": 0.003232,
+          "mean_seconds": 3.4784358333369405,
+          "p95_seconds": 4.086520400014706
+        },
+        "CD008054": {
+          "n": 4,
+          "accuracy": 0.75,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.75,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.25,
+          "review_n": 1,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 1,
+            "exclude": 2,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "failed": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.25,
+          "known_cost": 0.008692,
+          "per_document": 0.002173,
+          "mean_seconds": 3.432219933330392,
+          "p95_seconds": 3.709381399996346
+        },
+        "CD008081": {
+          "n": 1,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 1
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.004538,
+          "per_document": 0.004538,
+          "mean_seconds": 2.858677800017176,
+          "p95_seconds": 2.858677800017176
+        },
+        "CD008122": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "include": 1,
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.007072,
+          "per_document": 0.0023573333333333332,
+          "mean_seconds": 3.038829266675748,
+          "p95_seconds": 3.39430660000653
+        },
+        "CD008587": {
+          "n": 2,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.005058,
+          "per_document": 0.002529,
+          "mean_seconds": 2.8722377000085544,
+          "p95_seconds": 3.0414463999914005
+        }
+      },
+      "natural": {
+        "n": 4,
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 1.0,
+        "retained": null,
+        "false_exclusion": null,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 4,
+        "safe_exclusion_fraction": 1.0,
+        "counts": {
+          "exclude": 4
+        },
+        "matrix": {
+          "include": {},
+          "exclude": {
+            "exclude": 4
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.011423599999999999,
+        "per_document": 0.0028558999999999998,
+        "mean_seconds": 3.2188156750053167,
+        "p95_seconds": 4.086520400014706
+      },
+      "references": 32,
+      "located": 32,
+      "initial_valid": 12,
+      "initial_json_valid": 12,
+      "submissions": 12,
+      "valid_json": 12,
+      "validated": 12
+    },
+    {
+      "phase": "dev",
+      "mode": "all",
+      "n": 12,
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "coverage": 0.0,
+      "retained": 1.0,
+      "false_exclusion": 0.0,
+      "review": 1.0,
+      "review_n": 12,
+      "safe_exclusions": 0,
+      "safe_exclusion_fraction": 0.0,
+      "counts": {
+        "failed": 12
+      },
+      "matrix": {
+        "include": {
+          "failed": 3
+        },
+        "exclude": {
+          "failed": 9
+        }
+      },
+      "failures": 1.0,
+      "known_cost": 0.0130088,
+      "per_document": 0.0010840666666666666,
+      "mean_seconds": 0.8494745833304478,
+      "p95_seconds": 1.1954060999851208,
+      "topics": {
+        "CD007427": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0038231999999999997,
+          "per_document": 0.0012744,
+          "mean_seconds": 1.0248354333258856,
+          "p95_seconds": 1.1954060999851208
+        },
+        "CD008054": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0027,
+          "per_document": 0.0009000000000000001,
+          "mean_seconds": 0.8020031666771198,
+          "p95_seconds": 0.8449813000042923
+        },
+        "CD008081": {
+          "n": 1,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 1,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 1
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 1
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019848,
+          "per_document": 0.0019848,
+          "mean_seconds": 0.8495404999994207,
+          "p95_seconds": 0.8495404999994207
+        },
+        "CD008122": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.002568,
+          "per_document": 0.000856,
+          "mean_seconds": 0.791029033328717,
+          "p95_seconds": 0.8035501999838743
+        },
+        "CD008587": {
+          "n": 2,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 2,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 2
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019328,
+          "per_document": 0.0009664,
+          "mean_seconds": 0.745275799985393,
+          "p95_seconds": 0.7721822999883443
+        }
+      },
+      "natural": {
+        "n": 4,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 0.0,
+        "retained": null,
+        "false_exclusion": null,
+        "review": 1.0,
+        "review_n": 4,
+        "safe_exclusions": 0,
+        "safe_exclusion_fraction": 0.0,
+        "counts": {
+          "failed": 4
+        },
+        "matrix": {
+          "include": {},
+          "exclude": {
+            "failed": 4
+          }
+        },
+        "failures": 1.0,
+        "known_cost": 0.0043711999999999996,
+        "per_document": 0.0010927999999999999,
+        "mean_seconds": 0.8632512749973102,
+        "p95_seconds": 0.9769938999961596
+      },
+      "references": 0,
+      "located": 0,
+      "initial_valid": 0,
+      "initial_json_valid": 0,
+      "submissions": 0,
+      "valid_json": 0,
+      "validated": 0
+    },
+    {
+      "phase": "dev",
+      "mode": "none",
+      "n": 13,
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "coverage": 0.0,
+      "retained": 1.0,
+      "false_exclusion": 0.0,
+      "review": 1.0,
+      "review_n": 13,
+      "safe_exclusions": 0,
+      "safe_exclusion_fraction": 0.0,
+      "counts": {
+        "failed": 13
+      },
+      "matrix": {
+        "include": {
+          "failed": 4
+        },
+        "exclude": {
+          "failed": 9
+        }
+      },
+      "failures": 1.0,
+      "known_cost": 0.013908799999999999,
+      "per_document": 0.0010699076923076922,
+      "mean_seconds": 0.8921490615399447,
+      "p95_seconds": 1.8967083999887109,
+      "topics": {
+        "CD007427": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0038231999999999997,
+          "per_document": 0.0012744,
+          "mean_seconds": 1.269444199996845,
+          "p95_seconds": 1.8967083999887109
+        },
+        "CD008054": {
+          "n": 4,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 4,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 4
+          },
+          "matrix": {
+            "include": {
+              "failed": 2
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0036,
+          "per_document": 0.0009,
+          "mean_seconds": 0.7583965750018251,
+          "p95_seconds": 0.7772845999861602
+        },
+        "CD008081": {
+          "n": 1,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 1,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 1
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 1
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019848,
+          "per_document": 0.0019848,
+          "mean_seconds": 0.8525569000048563,
+          "p95_seconds": 0.8525569000048563
+        },
+        "CD008122": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.002568,
+          "per_document": 0.000856,
+          "mean_seconds": 0.8087047666776925,
+          "p95_seconds": 0.8571577000257093
+        },
+        "CD008587": {
+          "n": 2,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 2,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 2
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019328,
+          "per_document": 0.0009664,
+          "mean_seconds": 0.7386738499917556,
+          "p95_seconds": 0.7449541999958456
+        }
+      },
+      "natural": {
+        "n": 4,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 0.0,
+        "retained": null,
+        "false_exclusion": null,
+        "review": 1.0,
+        "review_n": 4,
+        "safe_exclusions": 0,
+        "safe_exclusion_fraction": 0.0,
+        "counts": {
+          "failed": 4
+        },
+        "matrix": {
+          "include": {},
+          "exclude": {
+            "failed": 4
+          }
+        },
+        "failures": 1.0,
+        "known_cost": 0.0043711999999999996,
+        "per_document": 0.0010927999999999999,
+        "mean_seconds": 1.1344477249949705,
+        "p95_seconds": 1.8967083999887109
+      },
+      "references": 0,
+      "located": 0,
+      "initial_valid": 0,
+      "initial_json_valid": 0,
+      "submissions": 0,
+      "valid_json": 0,
+      "validated": 0
+    },
+    {
+      "phase": "dev",
+      "mode": "risk",
+      "n": 13,
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "coverage": 0.0,
+      "retained": 1.0,
+      "false_exclusion": 0.0,
+      "review": 1.0,
+      "review_n": 13,
+      "safe_exclusions": 0,
+      "safe_exclusion_fraction": 0.0,
+      "counts": {
+        "failed": 13
+      },
+      "matrix": {
+        "include": {
+          "failed": 4
+        },
+        "exclude": {
+          "failed": 9
+        }
+      },
+      "failures": 1.0,
+      "known_cost": 0.013908799999999999,
+      "per_document": 0.0010699076923076922,
+      "mean_seconds": 0.9328691307701564,
+      "p95_seconds": 1.9479190000274684,
+      "topics": {
+        "CD007427": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0038231999999999997,
+          "per_document": 0.0012744,
+          "mean_seconds": 1.1735711000025428,
+          "p95_seconds": 1.9479190000274684
+        },
+        "CD008054": {
+          "n": 4,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 4,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 4
+          },
+          "matrix": {
+            "include": {
+              "failed": 2
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0036,
+          "per_document": 0.0009,
+          "mean_seconds": 0.8256828499943367,
+          "p95_seconds": 0.9143752999952994
+        },
+        "CD008081": {
+          "n": 1,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 1,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 1
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 1
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019848,
+          "per_document": 0.0019848,
+          "mean_seconds": 1.0441277000063565,
+          "p95_seconds": 1.0441277000063565
+        },
+        "CD008122": {
+          "n": 3,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 1.0,
+          "review_n": 3,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "failed": 1
+            },
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.002568,
+          "per_document": 0.000856,
+          "mean_seconds": 0.8152520666772034,
+          "p95_seconds": 0.8477176000014879
+        },
+        "CD008587": {
+          "n": 2,
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 0.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 1.0,
+          "review_n": 2,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "failed": 2
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "failed": 2
+            }
+          },
+          "failures": 1.0,
+          "known_cost": 0.0019328,
+          "per_document": 0.0009664,
+          "mean_seconds": 0.906985049994546,
+          "p95_seconds": 1.0322864000045229
+        }
+      },
+      "natural": {
+        "n": 4,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 0.0,
+        "retained": null,
+        "false_exclusion": null,
+        "review": 1.0,
+        "review_n": 4,
+        "safe_exclusions": 0,
+        "safe_exclusion_fraction": 0.0,
+        "counts": {
+          "failed": 4
+        },
+        "matrix": {
+          "include": {},
+          "exclude": {
+            "failed": 4
+          }
+        },
+        "failures": 1.0,
+        "known_cost": 0.0043711999999999996,
+        "per_document": 0.0010927999999999999,
+        "mean_seconds": 1.1321599000075366,
+        "p95_seconds": 1.9479190000274684
+      },
+      "references": 0,
+      "located": 0,
+      "initial_valid": 0,
+      "initial_json_valid": 0,
+      "submissions": 0,
+      "valid_json": 0,
+      "validated": 0
+    },
+    {
+      "phase": "dev_fixed",
+      "mode": "C2",
+      "n": 25,
+      "accuracy": 0.92,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "coverage": 1.0,
+      "retained": 0.75,
+      "false_exclusion": 0.25,
+      "review": 0.0,
+      "review_n": 0,
+      "safe_exclusions": 17,
+      "safe_exclusion_fraction": 0.68,
+      "counts": {
+        "exclude": 19,
+        "include": 6
+      },
+      "matrix": {
+        "include": {
+          "include": 6,
+          "exclude": 2
+        },
+        "exclude": {
+          "exclude": 17
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.0725696,
+      "per_document": 0.002902784,
+      "mean_seconds": 3.3510409879975485,
+      "p95_seconds": 4.323286099999677,
+      "topics": {
+        "CD007427": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 5,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0190872,
+          "per_document": 0.0031812,
+          "mean_seconds": 3.5748852999919714,
+          "p95_seconds": 4.478524199977983
+        },
+        "CD008054": {
+          "n": 7,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.5714285714285714,
+          "counts": {
+            "include": 3,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0178004,
+          "per_document": 0.002542914285714286,
+          "mean_seconds": 3.28985570000285,
+          "p95_seconds": 3.7222193000197876
+        },
+        "CD008081": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.013709200000000001,
+          "per_document": 0.0045697333333333335,
+          "mean_seconds": 3.4386593000090215,
+          "p95_seconds": 4.063219800009392
+        },
+        "CD008122": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "coverage": 1.0,
+          "retained": 0.6666666666666666,
+          "false_exclusion": 0.3333333333333333,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 2,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 2,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0143164,
+          "per_document": 0.002386066666666667,
+          "mean_seconds": 3.1652767833244675,
+          "p95_seconds": 3.3812573999748565
+        },
+        "CD008587": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0076564,
+          "per_document": 0.0025521333333333334,
+          "mean_seconds": 3.3300281333310218,
+          "p95_seconds": 4.323286099999677
+        }
+      },
+      "natural": {
+        "n": 9,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 1.0,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 8,
+        "safe_exclusion_fraction": 0.8888888888888888,
+        "counts": {
+          "exclude": 8,
+          "include": 1
+        },
+        "matrix": {
+          "include": {
+            "include": 1
+          },
+          "exclude": {
+            "exclude": 8
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.0279904,
+        "per_document": 0.003110044444444444,
+        "mean_seconds": 3.3763175444392903,
+        "p95_seconds": 4.478524199977983
+      },
+      "references": 69,
+      "located": 69,
+      "initial_valid": 25,
+      "initial_json_valid": 25,
+      "submissions": 25,
+      "valid_json": 25,
+      "validated": 25
+    },
+    {
+      "phase": "dev_fixed",
+      "mode": "all",
+      "n": 25,
+      "accuracy": 0.96,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "coverage": 1.0,
+      "retained": 0.875,
+      "false_exclusion": 0.125,
+      "review": 0.0,
+      "review_n": 0,
+      "safe_exclusions": 17,
+      "safe_exclusion_fraction": 0.68,
+      "counts": {
+        "exclude": 18,
+        "include": 7
+      },
+      "matrix": {
+        "include": {
+          "include": 7,
+          "exclude": 1
+        },
+        "exclude": {
+          "exclude": 17
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.1157204,
+      "per_document": 0.004628816,
+      "mean_seconds": 5.4232762319990435,
+      "p95_seconds": 6.807020800013561,
+      "topics": {
+        "CD007427": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 5,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0302616,
+          "per_document": 0.0050436,
+          "mean_seconds": 5.257705833336028,
+          "p95_seconds": 5.923794500005897
+        },
+        "CD008054": {
+          "n": 7,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.5714285714285714,
+          "counts": {
+            "include": 3,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0288724,
+          "per_document": 0.004124628571428571,
+          "mean_seconds": 5.306022599992242,
+          "p95_seconds": 6.307218200003263
+        },
+        "CD008081": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0213,
+          "per_document": 0.0070999999999999995,
+          "mean_seconds": 6.094603299997591,
+          "p95_seconds": 6.807020800013561
+        },
+        "CD008122": {
+          "n": 6,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 3,
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0230556,
+          "per_document": 0.0038426,
+          "mean_seconds": 5.324258250004884,
+          "p95_seconds": 5.698785499989754
+        },
+        "CD008587": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0122308,
+          "per_document": 0.004076933333333334,
+          "mean_seconds": 5.5547177333307145,
+          "p95_seconds": 6.8423277999972925
+        }
+      },
+      "natural": {
+        "n": 9,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 1.0,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 8,
+        "safe_exclusion_fraction": 0.8888888888888888,
+        "counts": {
+          "exclude": 8,
+          "include": 1
+        },
+        "matrix": {
+          "include": {
+            "include": 1
+          },
+          "exclude": {
+            "exclude": 8
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.0445432,
+        "per_document": 0.004949244444444444,
+        "mean_seconds": 5.683337644447521,
+        "p95_seconds": 6.8423277999972925
+      },
+      "references": 58,
+      "located": 58,
+      "initial_valid": 25,
+      "initial_json_valid": 25,
+      "submissions": 50,
+      "valid_json": 50,
+      "validated": 25
+    },
+    {
+      "phase": "dev_fixed",
+      "mode": "none",
+      "n": 25,
+      "accuracy": 0.92,
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1": 0.875,
+      "coverage": 1.0,
+      "retained": 0.875,
+      "false_exclusion": 0.125,
+      "review": 0.0,
+      "review_n": 0,
+      "safe_exclusions": 16,
+      "safe_exclusion_fraction": 0.64,
+      "counts": {
+        "exclude": 17,
+        "include": 8
+      },
+      "matrix": {
+        "include": {
+          "include": 7,
+          "exclude": 1
+        },
+        "exclude": {
+          "exclude": 16,
+          "include": 1
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.0715016,
+      "per_document": 0.002860064,
+      "mean_seconds": 3.0792029239970726,
+      "p95_seconds": 4.043201699998463,
+      "topics": {
+        "CD007427": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 5,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0188556,
+          "per_document": 0.0031426,
+          "mean_seconds": 3.3460690833308036,
+          "p95_seconds": 5.293257100012852
+        },
+        "CD008054": {
+          "n": 7,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.5714285714285714,
+          "counts": {
+            "include": 3,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0174972,
+          "per_document": 0.0024996000000000003,
+          "mean_seconds": 3.137569471428703,
+          "p95_seconds": 4.043201699998463
+        },
+        "CD008081": {
+          "n": 3,
+          "accuracy": 0.6666666666666666,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 2,
+            "include": 1
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 2,
+              "include": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.013600399999999999,
+          "per_document": 0.004533466666666666,
+          "mean_seconds": 3.1828098000066043,
+          "p95_seconds": 3.3967079000140075
+        },
+        "CD008122": {
+          "n": 6,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 3,
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.014004800000000001,
+          "per_document": 0.0023341333333333335,
+          "mean_seconds": 2.837361883323562,
+          "p95_seconds": 3.11399509999319
+        },
+        "CD008587": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.007543599999999999,
+          "per_document": 0.002514533333333333,
+          "mean_seconds": 2.789357199993295,
+          "p95_seconds": 3.0813962999964133
+        }
+      },
+      "natural": {
+        "n": 9,
+        "accuracy": 0.8888888888888888,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "coverage": 1.0,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 7,
+        "safe_exclusion_fraction": 0.7777777777777778,
+        "counts": {
+          "exclude": 7,
+          "include": 2
+        },
+        "matrix": {
+          "include": {
+            "include": 1
+          },
+          "exclude": {
+            "exclude": 7,
+            "include": 1
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.027636,
+        "per_document": 0.003070666666666667,
+        "mean_seconds": 3.2856966777762864,
+        "p95_seconds": 5.293257100012852
+      },
+      "references": 56,
+      "located": 56,
+      "initial_valid": 25,
+      "initial_json_valid": 25,
+      "submissions": 25,
+      "valid_json": 25,
+      "validated": 25
+    },
+    {
+      "phase": "dev_fixed",
+      "mode": "risk",
+      "n": 25,
+      "accuracy": 0.92,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "coverage": 1.0,
+      "retained": 0.75,
+      "false_exclusion": 0.25,
+      "review": 0.0,
+      "review_n": 0,
+      "safe_exclusions": 17,
+      "safe_exclusion_fraction": 0.68,
+      "counts": {
+        "exclude": 19,
+        "include": 6
+      },
+      "matrix": {
+        "include": {
+          "include": 6,
+          "exclude": 2
+        },
+        "exclude": {
+          "exclude": 17
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.0715336,
+      "per_document": 0.002861344,
+      "mean_seconds": 3.106751984000439,
+      "p95_seconds": 3.6577507999900263,
+      "topics": {
+        "CD007427": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.6666666666666666,
+          "counts": {
+            "exclude": 5,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0188796,
+          "per_document": 0.0031466,
+          "mean_seconds": 3.204387116667931,
+          "p95_seconds": 4.4317544999939855
+        },
+        "CD008054": {
+          "n": 7,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.5714285714285714,
+          "counts": {
+            "include": 3,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 3
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0174932,
+          "per_document": 0.0024990285714285715,
+          "mean_seconds": 3.0117533000011463,
+          "p95_seconds": 3.2159835000056773
+        },
+        "CD008081": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0135984,
+          "per_document": 0.0045328,
+          "mean_seconds": 3.262685399997281,
+          "p95_seconds": 3.6577507999900263
+        },
+        "CD008122": {
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "coverage": 1.0,
+          "retained": 0.6666666666666666,
+          "false_exclusion": 0.3333333333333333,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 2,
+            "exclude": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 2,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0140168,
+          "per_document": 0.0023361333333333334,
+          "mean_seconds": 3.157090533330726,
+          "p95_seconds": 3.475895399984438
+        },
+        "CD008587": {
+          "n": 3,
+          "accuracy": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "coverage": 1.0,
+          "retained": null,
+          "false_exclusion": null,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 1.0,
+          "counts": {
+            "exclude": 3
+          },
+          "matrix": {
+            "include": {},
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0075455999999999995,
+          "per_document": 0.0025152,
+          "mean_seconds": 2.8765348000063873,
+          "p95_seconds": 3.2396462000033353
+        }
+      },
+      "natural": {
+        "n": 9,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 1.0,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0,
+        "review_n": 0,
+        "safe_exclusions": 8,
+        "safe_exclusion_fraction": 0.8888888888888888,
+        "counts": {
+          "exclude": 8,
+          "include": 1
+        },
+        "matrix": {
+          "include": {
+            "include": 1
+          },
+          "exclude": {
+            "exclude": 8
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.027625999999999998,
+        "per_document": 0.0030695555555555554,
+        "mean_seconds": 3.1859200444402327,
+        "p95_seconds": 4.4317544999939855
+      },
+      "references": 60,
+      "located": 60,
+      "initial_valid": 25,
+      "initial_json_valid": 25,
+      "submissions": 25,
+      "valid_json": 25,
+      "validated": 25
+    },
+    {
+      "phase": "repeat",
+      "mode": "A",
+      "n": 50,
+      "accuracy": 0.7,
+      "precision": 0.875,
+      "recall": 0.35,
+      "f1": 0.5,
+      "coverage": 0.94,
+      "retained": 0.45,
+      "false_exclusion": 0.55,
+      "review": 0.06,
+      "review_n": 3,
+      "safe_exclusions": 28,
+      "safe_exclusion_fraction": 0.56,
+      "counts": {
+        "include": 8,
+        "exclude": 39,
+        "uncertain": 3
+      },
+      "matrix": {
+        "include": {
+          "include": 7,
+          "uncertain": 2,
+          "exclude": 11
+        },
+        "exclude": {
+          "include": 1,
+          "exclude": 28,
+          "uncertain": 1
+        }
+      },
+      "failures": 0.0,
+      "known_cost": 0.0957948,
+      "per_document": 0.001915896,
+      "mean_seconds": 2.059018595999805,
+      "p95_seconds": 2.9139222000085283,
+      "topics": {
+        "CD008803": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "include": 3,
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "include": 1,
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0088708,
+          "per_document": 0.0017741599999999999,
+          "mean_seconds": 2.1484049000020606,
+          "p95_seconds": 2.5547576999815647
+        },
+        "CD009175": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0058156,
+          "per_document": 0.00116312,
+          "mean_seconds": 2.0012440800026523,
+          "p95_seconds": 2.3477966000209562
+        },
+        "CD010213": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "exclude": 2,
+            "include": 2,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 2,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.007508,
+          "per_document": 0.0015016,
+          "mean_seconds": 1.9797911199915688,
+          "p95_seconds": 2.304785799991805
+        },
+        "CD010438": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0059172,
+          "per_document": 0.00118344,
+          "mean_seconds": 2.0741529199993236,
+          "p95_seconds": 2.745265399978962
+        },
+        "CD010542": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.8,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0091296,
+          "per_document": 0.00182592,
+          "mean_seconds": 2.0291321000026072,
+          "p95_seconds": 2.4847417999990284
+        },
+        "CD010653": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.007228,
+          "per_document": 0.0014456,
+          "mean_seconds": 1.8046491599990986,
+          "p95_seconds": 1.9134426999953575
+        },
+        "CD010680": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.006126400000000001,
+          "per_document": 0.00122528,
+          "mean_seconds": 1.8782186800031924,
+          "p95_seconds": 2.190669900010107
+        },
+        "CD010705": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0089652,
+          "per_document": 0.0017930399999999999,
+          "mean_seconds": 1.9195272600045428,
+          "p95_seconds": 2.0971552000264637
+        },
+        "CD011431": {
+          "n": 5,
+          "accuracy": 0.4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 0.3333333333333333,
+          "false_exclusion": 0.6666666666666666,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0066052,
+          "per_document": 0.00132104,
+          "mean_seconds": 1.9908768799970857,
+          "p95_seconds": 2.3663324000081047
+        },
+        "CD012165": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0296288,
+          "per_document": 0.00592576,
+          "mean_seconds": 2.76418885999592,
+          "p95_seconds": 3.3882634000037797
+        }
+      },
+      "natural": {
+        "n": 31,
+        "accuracy": 0.9032258064516129,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.9354838709677419,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.06451612903225806,
+        "review_n": 2,
+        "safe_exclusions": 28,
+        "safe_exclusion_fraction": 0.9032258064516129,
+        "counts": {
+          "include": 1,
+          "exclude": 28,
+          "uncertain": 2
+        },
+        "matrix": {
+          "include": {
+            "uncertain": 1
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 28,
+            "uncertain": 1
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.05852,
+        "per_document": 0.001887741935483871,
+        "mean_seconds": 2.0172543677411254,
+        "p95_seconds": 2.923137699981453
+      },
+      "references": 74,
+      "located": 74,
+      "initial_valid": 0,
+      "initial_json_valid": 0,
+      "submissions": 0,
+      "valid_json": 0,
+      "validated": 50
+    },
+    {
+      "phase": "repeat",
+      "mode": "B",
+      "n": 50,
+      "accuracy": 0.7,
+      "precision": 0.6666666666666666,
+      "recall": 0.6,
+      "f1": 0.631578947368421,
+      "coverage": 0.9,
+      "retained": 0.8,
+      "false_exclusion": 0.2,
+      "review": 0.1,
+      "review_n": 5,
+      "safe_exclusions": 23,
+      "safe_exclusion_fraction": 0.46,
+      "counts": {
+        "include": 18,
+        "exclude": 27,
+        "uncertain": 4,
+        "failed": 1
+      },
+      "matrix": {
+        "include": {
+          "include": 12,
+          "exclude": 4,
+          "uncertain": 4
+        },
+        "exclude": {
+          "include": 6,
+          "exclude": 23,
+          "failed": 1
+        }
+      },
+      "failures": 0.02,
+      "known_cost": 0.1698256,
+      "per_document": 0.003396512,
+      "mean_seconds": 2.950002286004019,
+      "p95_seconds": 3.9819997000158764,
+      "topics": {
+        "CD008803": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 0.2,
+          "counts": {
+            "include": 4,
+            "exclude": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "include": 2,
+              "exclude": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0153268,
+          "per_document": 0.00306536,
+          "mean_seconds": 2.953071580012329,
+          "p95_seconds": 3.2698422000103164
+        },
+        "CD009175": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0093996,
+          "per_document": 0.0018799199999999998,
+          "mean_seconds": 2.859239400009392,
+          "p95_seconds": 3.254999400000088
+        },
+        "CD010213": {
+          "n": 5,
+          "accuracy": 0.4,
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.5714285714285714,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "include": 5
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "include": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.013364000000000001,
+          "per_document": 0.0026728000000000003,
+          "mean_seconds": 2.832744140003342,
+          "p95_seconds": 3.372225300001446
+        },
+        "CD010438": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0099832,
+          "per_document": 0.00199664,
+          "mean_seconds": 2.6564800599997396,
+          "p95_seconds": 2.8514847999904305
+        },
+        "CD010542": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.8,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0160956,
+          "per_document": 0.0032191200000000002,
+          "mean_seconds": 2.7722366200061517,
+          "p95_seconds": 3.2900017999927513
+        },
+        "CD010653": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.012896,
+          "per_document": 0.0025792,
+          "mean_seconds": 2.772964460006915,
+          "p95_seconds": 3.1605345000280067
+        },
+        "CD010680": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0099624,
+          "per_document": 0.00199248,
+          "mean_seconds": 2.7333214799931738,
+          "p95_seconds": 2.8843006000097375
+        },
+        "CD010705": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "exclude": 2,
+            "include": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 2,
+              "include": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.015589200000000001,
+          "per_document": 0.00311784,
+          "mean_seconds": 2.915029100002721,
+          "p95_seconds": 3.7634605999919586
+        },
+        "CD011431": {
+          "n": 5,
+          "accuracy": 0.2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.6,
+          "retained": 0.3333333333333333,
+          "false_exclusion": 0.6666666666666666,
+          "review": 0.4,
+          "review_n": 2,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 0.2,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2,
+              "uncertain": 1
+            },
+            "exclude": {
+              "failed": 1,
+              "exclude": 1
+            }
+          },
+          "failures": 0.2,
+          "known_cost": 0.00968,
+          "per_document": 0.0019359999999999998,
+          "mean_seconds": 2.7496151999977885,
+          "p95_seconds": 3.567977400001837
+        },
+        "CD012165": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0575288,
+          "per_document": 0.01150576,
+          "mean_seconds": 4.255320820008637,
+          "p95_seconds": 4.835378999996465
+        }
+      },
+      "natural": {
+        "n": 31,
+        "accuracy": 0.7419354838709677,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.9354838709677419,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.06451612903225806,
+        "review_n": 2,
+        "safe_exclusions": 23,
+        "safe_exclusion_fraction": 0.7419354838709677,
+        "counts": {
+          "include": 6,
+          "exclude": 23,
+          "uncertain": 1,
+          "failed": 1
+        },
+        "matrix": {
+          "include": {
+            "uncertain": 1
+          },
+          "exclude": {
+            "include": 6,
+            "exclude": 23,
+            "failed": 1
+          }
+        },
+        "failures": 0.03225806451612903,
+        "known_cost": 0.103754,
+        "per_document": 0.0033469032258064517,
+        "mean_seconds": 2.902041219359812,
+        "p95_seconds": 3.9819997000158764
+      },
+      "references": 96,
+      "located": 96,
+      "initial_valid": 49,
+      "initial_json_valid": 49,
+      "submissions": 49,
+      "valid_json": 49,
+      "validated": 49
+    },
+    {
+      "phase": "repeat",
+      "mode": "C2",
+      "n": 50,
+      "accuracy": 0.74,
+      "precision": 0.8461538461538461,
+      "recall": 0.55,
+      "f1": 0.6666666666666666,
+      "coverage": 0.88,
+      "retained": 0.75,
+      "false_exclusion": 0.25,
+      "review": 0.12,
+      "review_n": 6,
+      "safe_exclusions": 26,
+      "safe_exclusion_fraction": 0.52,
+      "counts": {
+        "include": 13,
+        "exclude": 31,
+        "uncertain": 5,
+        "failed": 1
+      },
+      "matrix": {
+        "include": {
+          "include": 11,
+          "exclude": 5,
+          "uncertain": 4
+        },
+        "exclude": {
+          "include": 2,
+          "exclude": 26,
+          "uncertain": 1,
+          "failed": 1
+        }
+      },
+      "failures": 0.02,
+      "known_cost": 0.1711964,
+      "per_document": 0.003423928,
+      "mean_seconds": 3.208838766001281,
+      "p95_seconds": 5.15722769999411,
+      "topics": {
+        "CD008803": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "include": 3,
+            "exclude": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "include": 1,
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0154588,
+          "per_document": 0.00309176,
+          "mean_seconds": 3.131808820005972,
+          "p95_seconds": 3.258256300003268
+        },
+        "CD009175": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0095496,
+          "per_document": 0.00190992,
+          "mean_seconds": 2.928337559994543,
+          "p95_seconds": 3.1238737999810837
+        },
+        "CD010213": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 0.2,
+          "counts": {
+            "uncertain": 1,
+            "exclude": 1,
+            "include": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "uncertain": 1,
+              "exclude": 1,
+              "include": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.013479999999999999,
+          "per_document": 0.0026959999999999996,
+          "mean_seconds": 2.999511600000551,
+          "p95_seconds": 3.1933528999798
+        },
+        "CD010438": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0101112,
+          "per_document": 0.0020222400000000002,
+          "mean_seconds": 2.7311456400086174,
+          "p95_seconds": 2.803349800000433
+        },
+        "CD010542": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.8,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0162116,
+          "per_document": 0.00324232,
+          "mean_seconds": 2.930274200002896,
+          "p95_seconds": 3.54677030001767
+        },
+        "CD010653": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.013042,
+          "per_document": 0.0026084,
+          "mean_seconds": 2.925161460007075,
+          "p95_seconds": 3.62708819998079
+        },
+        "CD010680": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.010114399999999999,
+          "per_document": 0.00202288,
+          "mean_seconds": 2.8865832399984357,
+          "p95_seconds": 3.0123981999931857
+        },
+        "CD010705": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0157472,
+          "per_document": 0.00314944,
+          "mean_seconds": 3.39934003999806,
+          "p95_seconds": 3.8243936999933794
+        },
+        "CD011431": {
+          "n": 5,
+          "accuracy": 0.2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.6,
+          "retained": 0.3333333333333333,
+          "false_exclusion": 0.6666666666666666,
+          "review": 0.4,
+          "review_n": 2,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 0.2,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2,
+              "uncertain": 1
+            },
+            "exclude": {
+              "failed": 1,
+              "exclude": 1
+            }
+          },
+          "failures": 0.2,
+          "known_cost": 0.0098628,
+          "per_document": 0.00197256,
+          "mean_seconds": 3.4228499199962243,
+          "p95_seconds": 5.15722769999411
+        },
+        "CD012165": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0576188,
+          "per_document": 0.01152376,
+          "mean_seconds": 4.733375180000439,
+          "p95_seconds": 5.650061899999855
+        }
+      },
+      "natural": {
+        "n": 31,
+        "accuracy": 0.8387096774193549,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.9032258064516129,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.0967741935483871,
+        "review_n": 3,
+        "safe_exclusions": 26,
+        "safe_exclusion_fraction": 0.8387096774193549,
+        "counts": {
+          "include": 2,
+          "exclude": 26,
+          "uncertain": 2,
+          "failed": 1
+        },
+        "matrix": {
+          "include": {
+            "uncertain": 1
+          },
+          "exclude": {
+            "include": 2,
+            "exclude": 26,
+            "uncertain": 1,
+            "failed": 1
+          }
+        },
+        "failures": 0.03225806451612903,
+        "known_cost": 0.1046396,
+        "per_document": 0.0033754709677419354,
+        "mean_seconds": 3.1920086935476113,
+        "p95_seconds": 5.15722769999411
+      },
+      "references": 112,
+      "located": 112,
+      "initial_valid": 49,
+      "initial_json_valid": 49,
+      "submissions": 49,
+      "valid_json": 49,
+      "validated": 49
+    },
+    {
+      "phase": "repeat",
+      "mode": "all",
+      "n": 50,
+      "accuracy": 0.7,
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285714,
+      "coverage": 0.92,
+      "retained": 0.7,
+      "false_exclusion": 0.3,
+      "review": 0.08,
+      "review_n": 4,
+      "safe_exclusions": 25,
+      "safe_exclusion_fraction": 0.5,
+      "counts": {
+        "include": 15,
+        "exclude": 31,
+        "failed": 1,
+        "uncertain": 3
+      },
+      "matrix": {
+        "include": {
+          "include": 10,
+          "failed": 1,
+          "exclude": 6,
+          "uncertain": 3
+        },
+        "exclude": {
+          "include": 5,
+          "exclude": 25
+        }
+      },
+      "failures": 0.02,
+      "known_cost": 0.2700976,
+      "per_document": 0.005401952,
+      "mean_seconds": 5.076578659997904,
+      "p95_seconds": 7.63853029999882,
+      "topics": {
+        "CD008803": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 1,
+          "safe_exclusion_fraction": 0.2,
+          "counts": {
+            "include": 4,
+            "exclude": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "include": 2,
+              "exclude": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.024912,
+          "per_document": 0.0049824,
+          "mean_seconds": 4.993223259993829,
+          "p95_seconds": 5.323199000005843
+        },
+        "CD009175": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.01585,
+          "per_document": 0.00317,
+          "mean_seconds": 4.7947110000008255,
+          "p95_seconds": 5.760254099994199
+        },
+        "CD010213": {
+          "n": 5,
+          "accuracy": 0.2,
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 0,
+          "safe_exclusion_fraction": 0.0,
+          "counts": {
+            "include": 4,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 1,
+              "failed": 1
+            },
+            "exclude": {
+              "include": 3
+            }
+          },
+          "failures": 0.2,
+          "known_cost": 0.0176324,
+          "per_document": 0.00352648,
+          "mean_seconds": 4.01789927999489,
+          "p95_seconds": 4.751887799997348
+        },
+        "CD010438": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 0.5,
+          "false_exclusion": 0.5,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.016618,
+          "per_document": 0.0033236000000000003,
+          "mean_seconds": 4.480292479996569,
+          "p95_seconds": 4.773231799976202
+        },
+        "CD010542": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 4,
+          "safe_exclusion_fraction": 0.8,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0259008,
+          "per_document": 0.0051801600000000005,
+          "mean_seconds": 4.9388285599881785,
+          "p95_seconds": 5.568094999995083
+        },
+        "CD010653": {
+          "n": 5,
+          "accuracy": 0.8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.8,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "uncertain": 1,
+            "include": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 1,
+              "include": 1
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0208132,
+          "per_document": 0.0041626400000000004,
+          "mean_seconds": 4.68344770000549,
+          "p95_seconds": 5.367089700012002
+        },
+        "CD010680": {
+          "n": 5,
+          "accuracy": 0.6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 1.0,
+          "retained": 0.0,
+          "false_exclusion": 1.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0167412,
+          "per_document": 0.00334824,
+          "mean_seconds": 4.646499659999972,
+          "p95_seconds": 5.410498000012012
+        },
+        "CD010705": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0252216,
+          "per_document": 0.00504432,
+          "mean_seconds": 5.088623640005244,
+          "p95_seconds": 5.903170400008094
+        },
+        "CD011431": {
+          "n": 5,
+          "accuracy": 0.4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coverage": 0.8,
+          "retained": 0.3333333333333333,
+          "false_exclusion": 0.6666666666666666,
+          "review": 0.2,
+          "review_n": 1,
+          "safe_exclusions": 2,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "exclude": 4,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 2,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 2
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.018522,
+          "per_document": 0.0037044,
+          "mean_seconds": 5.378248419990996,
+          "p95_seconds": 5.973293699993519
+        },
+        "CD012165": {
+          "n": 5,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 1.0,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 3,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 3,
+            "include": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0878864,
+          "per_document": 0.01757728,
+          "mean_seconds": 7.744012600003043,
+          "p95_seconds": 8.499064100004034
+        }
+      },
+      "natural": {
+        "n": 31,
+        "accuracy": 0.8064516129032258,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.967741935483871,
+        "retained": 1.0,
+        "false_exclusion": 0.0,
+        "review": 0.03225806451612903,
+        "review_n": 1,
+        "safe_exclusions": 25,
+        "safe_exclusion_fraction": 0.8064516129032258,
+        "counts": {
+          "include": 5,
+          "exclude": 25,
+          "uncertain": 1
+        },
+        "matrix": {
+          "include": {
+            "uncertain": 1
+          },
+          "exclude": {
+            "include": 5,
+            "exclude": 25
+          }
+        },
+        "failures": 0.0,
+        "known_cost": 0.1682044,
+        "per_document": 0.005425948387096775,
+        "mean_seconds": 5.080359632255427,
+        "p95_seconds": 7.63853029999882
+      },
+      "references": 88,
+      "located": 88,
+      "initial_valid": 49,
+      "initial_json_valid": 49,
+      "submissions": 98,
+      "valid_json": 98,
+      "validated": 49
+    },
+    {
+      "phase": "test",
+      "mode": "A",
+      "n": 500,
+      "accuracy": 0.706,
+      "precision": 0.9215686274509803,
+      "recall": 0.4413145539906103,
+      "f1": 0.5968253968253968,
+      "coverage": 0.882,
+      "retained": 0.6244131455399061,
+      "false_exclusion": 0.3755868544600939,
+      "review": 0.118,
+      "review_n": 59,
+      "safe_exclusions": 259,
+      "safe_exclusion_fraction": 0.518,
+      "counts": {
+        "exclude": 339,
+        "include": 102,
+        "uncertain": 43,
+        "failed": 16
+      },
+      "matrix": {
+        "include": {
+          "include": 94,
+          "exclude": 80,
+          "failed": 3,
+          "uncertain": 36
+        },
+        "exclude": {
+          "exclude": 259,
+          "include": 8,
+          "uncertain": 7,
+          "failed": 13
+        }
+      },
+      "failures": 0.032,
+      "known_cost": 0.914452,
+      "per_document": 0.0018289040000000001,
+      "mean_seconds": 2.2453432493997387,
+      "p95_seconds": 3.038769999984652,
+      "topics": {
+        "CD008803": {
+          "n": 50,
+          "accuracy": 0.86,
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85,
+          "coverage": 0.98,
+          "retained": 0.85,
+          "false_exclusion": 0.15,
+          "review": 0.02,
+          "review_n": 1,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 29,
+            "include": 20,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 17,
+              "exclude": 3
+            },
+            "exclude": {
+              "exclude": 26,
+              "include": 3,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0868676,
+          "per_document": 0.0017373520000000002,
+          "mean_seconds": 2.087739550000988,
+          "p95_seconds": 2.6417057999933604
+        },
+        "CD009175": {
+          "n": 50,
+          "accuracy": 0.78,
+          "precision": 1.0,
+          "recall": 0.45,
+          "f1": 0.6206896551724138,
+          "coverage": 0.9,
+          "retained": 0.7,
+          "false_exclusion": 0.3,
+          "review": 0.1,
+          "review_n": 5,
+          "safe_exclusions": 30,
+          "safe_exclusion_fraction": 0.6,
+          "counts": {
+            "exclude": 36,
+            "include": 9,
+            "failed": 1,
+            "uncertain": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 9,
+              "failed": 1,
+              "uncertain": 4,
+              "exclude": 6
+            },
+            "exclude": {
+              "exclude": 30
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.0526072,
+          "per_document": 0.001052144,
+          "mean_seconds": 1.9873694999987492,
+          "p95_seconds": 2.70476389999385
+        },
+        "CD010213": {
+          "n": 50,
+          "accuracy": 0.84,
+          "precision": 0.8947368421052632,
+          "recall": 0.7727272727272727,
+          "f1": 0.8292682926829268,
+          "coverage": 0.96,
+          "retained": 0.8181818181818182,
+          "false_exclusion": 0.18181818181818182,
+          "review": 0.04,
+          "review_n": 2,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "include": 19,
+            "exclude": 29,
+            "uncertain": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 17,
+              "exclude": 4,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 25,
+              "include": 2,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0779988,
+          "per_document": 0.0015599759999999998,
+          "mean_seconds": 2.107098867998575,
+          "p95_seconds": 2.724322599999141
+        },
+        "CD010438": {
+          "n": 50,
+          "accuracy": 0.6,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "coverage": 0.82,
+          "retained": 0.45,
+          "false_exclusion": 0.55,
+          "review": 0.18,
+          "review_n": 9,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 36,
+            "uncertain": 4,
+            "include": 5,
+            "failed": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 11,
+              "include": 5,
+              "failed": 1,
+              "uncertain": 3
+            },
+            "exclude": {
+              "exclude": 25,
+              "uncertain": 1,
+              "failed": 4
+            }
+          },
+          "failures": 0.1,
+          "known_cost": 0.0558236,
+          "per_document": 0.001116472,
+          "mean_seconds": 1.9078806119982619,
+          "p95_seconds": 2.685356399975717
+        },
+        "CD010542": {
+          "n": 50,
+          "accuracy": 0.66,
+          "precision": 0.8333333333333334,
+          "recall": 0.2631578947368421,
+          "f1": 0.4,
+          "coverage": 0.8,
+          "retained": 0.6842105263157895,
+          "false_exclusion": 0.3157894736842105,
+          "review": 0.2,
+          "review_n": 10,
+          "safe_exclusions": 28,
+          "safe_exclusion_fraction": 0.56,
+          "counts": {
+            "exclude": 34,
+            "uncertain": 9,
+            "failed": 1,
+            "include": 6
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 7,
+              "exclude": 6,
+              "failed": 1,
+              "include": 5
+            },
+            "exclude": {
+              "exclude": 28,
+              "uncertain": 2,
+              "include": 1
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.09185600000000001,
+          "per_document": 0.0018371200000000002,
+          "mean_seconds": 1.963042800000403,
+          "p95_seconds": 2.4932584000052884
+        },
+        "CD010653": {
+          "n": 50,
+          "accuracy": 0.72,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "coverage": 0.88,
+          "retained": 0.6190476190476191,
+          "false_exclusion": 0.38095238095238093,
+          "review": 0.12,
+          "review_n": 6,
+          "safe_exclusions": 29,
+          "safe_exclusion_fraction": 0.58,
+          "counts": {
+            "exclude": 37,
+            "uncertain": 6,
+            "include": 7
+          },
+          "matrix": {
+            "include": {
+              "exclude": 8,
+              "uncertain": 6,
+              "include": 7
+            },
+            "exclude": {
+              "exclude": 29
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.0716096,
+          "per_document": 0.0014321919999999999,
+          "mean_seconds": 1.8933107460010796,
+          "p95_seconds": 2.3805813000071794
+        },
+        "CD010680": {
+          "n": 50,
+          "accuracy": 0.56,
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "f1": 0.16666666666666666,
+          "coverage": 0.76,
+          "retained": 0.5454545454545454,
+          "false_exclusion": 0.45454545454545453,
+          "review": 0.24,
+          "review_n": 12,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 36,
+            "uncertain": 11,
+            "include": 2,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 10,
+              "uncertain": 10,
+              "include": 2
+            },
+            "exclude": {
+              "exclude": 26,
+              "uncertain": 1,
+              "failed": 1
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.0560784,
+          "per_document": 0.001121568,
+          "mean_seconds": 2.0422554800007493,
+          "p95_seconds": 3.038769999984652
+        },
+        "CD010705": {
+          "n": 50,
+          "accuracy": 0.84,
+          "precision": 1.0,
+          "recall": 0.7619047619047619,
+          "f1": 0.8648648648648649,
+          "coverage": 0.92,
+          "retained": 0.8095238095238095,
+          "false_exclusion": 0.19047619047619047,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 30,
+            "failed": 3,
+            "include": 16,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 16,
+              "exclude": 4,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 26,
+              "failed": 3
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.0827808,
+          "per_document": 0.001655616,
+          "mean_seconds": 2.0055375279998406,
+          "p95_seconds": 2.894637099991087
+        },
+        "CD011431": {
+          "n": 50,
+          "accuracy": 0.56,
+          "precision": 0.875,
+          "recall": 0.2692307692307692,
+          "f1": 0.4117647058823529,
+          "coverage": 0.9,
+          "retained": 0.38461538461538464,
+          "false_exclusion": 0.6153846153846154,
+          "review": 0.1,
+          "review_n": 5,
+          "safe_exclusions": 21,
+          "safe_exclusion_fraction": 0.42,
+          "counts": {
+            "uncertain": 4,
+            "exclude": 37,
+            "include": 8,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 3,
+              "exclude": 16,
+              "include": 7
+            },
+            "exclude": {
+              "exclude": 21,
+              "include": 1,
+              "uncertain": 1,
+              "failed": 1
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.0644096,
+          "per_document": 0.0012881919999999999,
+          "mean_seconds": 2.111356705998187,
+          "p95_seconds": 3.181695499981288
+        },
+        "CD012165": {
+          "n": 50,
+          "accuracy": 0.64,
+          "precision": 0.9,
+          "recall": 0.4090909090909091,
+          "f1": 0.5625,
+          "coverage": 0.9,
+          "retained": 0.45454545454545453,
+          "false_exclusion": 0.5454545454545454,
+          "review": 0.1,
+          "review_n": 5,
+          "safe_exclusions": 23,
+          "safe_exclusion_fraction": 0.46,
+          "counts": {
+            "exclude": 35,
+            "failed": 4,
+            "include": 10,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 12,
+              "include": 9,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 23,
+              "failed": 4,
+              "include": 1
+            }
+          },
+          "failures": 0.08,
+          "known_cost": 0.2744204,
+          "per_document": 0.005488408,
+          "mean_seconds": 4.347840704000555,
+          "p95_seconds": 21.60947210001177
+        }
+      },
+      "natural": {
+        "n": 278,
+        "accuracy": 0.8776978417266187,
+        "precision": 0.5294117647058824,
+        "recall": 0.47368421052631576,
+        "f1": 0.5,
+        "coverage": 0.9280575539568345,
+        "retained": 0.6842105263157895,
+        "false_exclusion": 0.3157894736842105,
+        "review": 0.07194244604316546,
+        "review_n": 20,
+        "safe_exclusions": 235,
+        "safe_exclusion_fraction": 0.8453237410071942,
+        "counts": {
+          "exclude": 241,
+          "include": 17,
+          "uncertain": 11,
+          "failed": 9
+        },
+        "matrix": {
+          "include": {
+            "include": 9,
+            "uncertain": 4,
+            "exclude": 6
+          },
+          "exclude": {
+            "exclude": 235,
+            "include": 8,
+            "uncertain": 7,
+            "failed": 9
+          }
+        },
+        "failures": 0.03237410071942446,
+        "known_cost": 0.494746,
+        "per_document": 0.0017796618705035972,
+        "mean_seconds": 2.319933285610813,
+        "p95_seconds": 2.864360999985365
+      },
+      "references": 816,
+      "located": 816,
+      "initial_valid": 0,
+      "initial_json_valid": 0,
+      "submissions": 0,
+      "valid_json": 0,
+      "validated": 484
+    },
+    {
+      "phase": "test",
+      "mode": "B",
+      "n": 500,
+      "accuracy": 0.778,
+      "precision": 0.8461538461538461,
+      "recall": 0.7230046948356808,
+      "f1": 0.779746835443038,
+      "coverage": 0.916,
+      "retained": 0.8075117370892019,
+      "false_exclusion": 0.19248826291079812,
+      "review": 0.084,
+      "review_n": 42,
+      "safe_exclusions": 235,
+      "safe_exclusion_fraction": 0.47,
+      "counts": {
+        "include": 182,
+        "exclude": 276,
+        "failed": 16,
+        "uncertain": 26
+      },
+      "matrix": {
+        "include": {
+          "include": 154,
+          "exclude": 41,
+          "failed": 1,
+          "uncertain": 17
+        },
+        "exclude": {
+          "include": 28,
+          "exclude": 235,
+          "uncertain": 9,
+          "failed": 15
+        }
+      },
+      "failures": 0.032,
+      "known_cost": 1.6424124,
+      "per_document": 0.0032848248,
+      "mean_seconds": 3.0880300331996406,
+      "p95_seconds": 4.247801399993477,
+      "topics": {
+        "CD008803": {
+          "n": 50,
+          "accuracy": 0.78,
+          "precision": 0.6551724137931034,
+          "recall": 0.95,
+          "f1": 0.7755102040816326,
+          "coverage": 1.0,
+          "retained": 0.95,
+          "false_exclusion": 0.05,
+          "review": 0.0,
+          "review_n": 0,
+          "safe_exclusions": 20,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "include": 29,
+            "exclude": 21
+          },
+          "matrix": {
+            "include": {
+              "include": 19,
+              "exclude": 1
+            },
+            "exclude": {
+              "include": 10,
+              "exclude": 20
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1512636,
+          "per_document": 0.003025272,
+          "mean_seconds": 2.9950742120004725,
+          "p95_seconds": 3.9665134999959264
+        },
+        "CD009175": {
+          "n": 50,
+          "accuracy": 0.88,
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85,
+          "coverage": 0.96,
+          "retained": 0.95,
+          "false_exclusion": 0.05,
+          "review": 0.04,
+          "review_n": 2,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 28,
+            "include": 20,
+            "failed": 1,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 17,
+              "failed": 1,
+              "exclude": 1,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 27,
+              "include": 3
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.087924,
+          "per_document": 0.00175848,
+          "mean_seconds": 2.7975435479998123,
+          "p95_seconds": 3.430464300006861
+        },
+        "CD010213": {
+          "n": 50,
+          "accuracy": 0.86,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88,
+          "coverage": 0.98,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.02,
+          "review_n": 1,
+          "safe_exclusions": 21,
+          "safe_exclusion_fraction": 0.42,
+          "counts": {
+            "include": 28,
+            "exclude": 21,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 22
+            },
+            "exclude": {
+              "exclude": 21,
+              "include": 6,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1369168,
+          "per_document": 0.002738336,
+          "mean_seconds": 2.8823025699995926,
+          "p95_seconds": 3.564592399983667
+        },
+        "CD010438": {
+          "n": 50,
+          "accuracy": 0.76,
+          "precision": 0.8666666666666667,
+          "recall": 0.65,
+          "f1": 0.7428571428571429,
+          "coverage": 0.92,
+          "retained": 0.7,
+          "false_exclusion": 0.3,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 31,
+            "include": 15,
+            "failed": 3,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 6,
+              "include": 13,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 25,
+              "include": 2,
+              "failed": 3
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.0950488,
+          "per_document": 0.001900976,
+          "mean_seconds": 2.785922068001237,
+          "p95_seconds": 3.6450309999927413
+        },
+        "CD010542": {
+          "n": 50,
+          "accuracy": 0.66,
+          "precision": 0.8571428571428571,
+          "recall": 0.3157894736842105,
+          "f1": 0.46153846153846156,
+          "coverage": 0.74,
+          "retained": 0.8421052631578947,
+          "false_exclusion": 0.15789473684210525,
+          "review": 0.26,
+          "review_n": 13,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 30,
+            "uncertain": 12,
+            "include": 7,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 10,
+              "exclude": 3,
+              "include": 6
+            },
+            "exclude": {
+              "exclude": 27,
+              "uncertain": 2,
+              "failed": 1,
+              "include": 1
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.1600132,
+          "per_document": 0.003200264,
+          "mean_seconds": 2.849652333999984,
+          "p95_seconds": 3.73682199997711
+        },
+        "CD010653": {
+          "n": 50,
+          "accuracy": 0.82,
+          "precision": 0.8421052631578947,
+          "recall": 0.7619047619047619,
+          "f1": 0.8,
+          "coverage": 0.94,
+          "retained": 0.8571428571428571,
+          "false_exclusion": 0.14285714285714285,
+          "review": 0.06,
+          "review_n": 3,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 28,
+            "uncertain": 3,
+            "include": 19
+          },
+          "matrix": {
+            "include": {
+              "include": 16,
+              "uncertain": 2,
+              "exclude": 3
+            },
+            "exclude": {
+              "exclude": 25,
+              "uncertain": 1,
+              "include": 3
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1285216,
+          "per_document": 0.002570432,
+          "mean_seconds": 2.824803202000912,
+          "p95_seconds": 3.525220100011211
+        },
+        "CD010680": {
+          "n": 50,
+          "accuracy": 0.74,
+          "precision": 0.9333333333333333,
+          "recall": 0.6363636363636364,
+          "f1": 0.7567567567567568,
+          "coverage": 0.92,
+          "retained": 0.6363636363636364,
+          "false_exclusion": 0.36363636363636365,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 23,
+          "safe_exclusion_fraction": 0.46,
+          "counts": {
+            "exclude": 31,
+            "include": 15,
+            "uncertain": 2,
+            "failed": 2
+          },
+          "matrix": {
+            "include": {
+              "exclude": 8,
+              "include": 14
+            },
+            "exclude": {
+              "exclude": 23,
+              "include": 1,
+              "uncertain": 2,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.09212000000000001,
+          "per_document": 0.0018424000000000001,
+          "mean_seconds": 2.8080205899983413,
+          "p95_seconds": 3.428707299986854
+        },
+        "CD010705": {
+          "n": 50,
+          "accuracy": 0.92,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "coverage": 0.92,
+          "retained": 1.0,
+          "false_exclusion": 0.0,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 25,
+            "failed": 4,
+            "include": 21
+          },
+          "matrix": {
+            "include": {
+              "include": 21
+            },
+            "exclude": {
+              "exclude": 25,
+              "failed": 4
+            }
+          },
+          "failures": 0.08,
+          "known_cost": 0.1413644,
+          "per_document": 0.002827288,
+          "mean_seconds": 2.775917751996312,
+          "p95_seconds": 3.669022899994161
+        },
+        "CD011431": {
+          "n": 50,
+          "accuracy": 0.6,
+          "precision": 0.9230769230769231,
+          "recall": 0.46153846153846156,
+          "f1": 0.6153846153846154,
+          "coverage": 0.84,
+          "retained": 0.5769230769230769,
+          "false_exclusion": 0.4230769230769231,
+          "review": 0.16,
+          "review_n": 8,
+          "safe_exclusions": 18,
+          "safe_exclusion_fraction": 0.36,
+          "counts": {
+            "exclude": 29,
+            "include": 13,
+            "uncertain": 6,
+            "failed": 2
+          },
+          "matrix": {
+            "include": {
+              "exclude": 11,
+              "include": 12,
+              "uncertain": 3
+            },
+            "exclude": {
+              "exclude": 18,
+              "include": 1,
+              "uncertain": 3,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.1073476,
+          "per_document": 0.002146952,
+          "mean_seconds": 2.843587441999698,
+          "p95_seconds": 3.789001199998893
+        },
+        "CD012165": {
+          "n": 50,
+          "accuracy": 0.76,
+          "precision": 0.9333333333333333,
+          "recall": 0.6363636363636364,
+          "f1": 0.7567567567567568,
+          "coverage": 0.94,
+          "retained": 0.6363636363636364,
+          "false_exclusion": 0.36363636363636365,
+          "review": 0.06,
+          "review_n": 3,
+          "safe_exclusions": 24,
+          "safe_exclusion_fraction": 0.48,
+          "counts": {
+            "exclude": 32,
+            "include": 15,
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 14,
+              "exclude": 8
+            },
+            "exclude": {
+              "exclude": 24,
+              "failed": 3,
+              "include": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.5418923999999999,
+          "per_document": 0.010837847999999999,
+          "mean_seconds": 5.317476614000043,
+          "p95_seconds": 22.731929400004447
+        }
+      },
+      "natural": {
+        "n": 278,
+        "accuracy": 0.8129496402877698,
+        "precision": 0.325,
+        "recall": 0.6842105263157895,
+        "f1": 0.4406779661016949,
+        "coverage": 0.9280575539568345,
+        "retained": 0.7368421052631579,
+        "false_exclusion": 0.2631578947368421,
+        "review": 0.07194244604316546,
+        "review_n": 20,
+        "safe_exclusions": 213,
+        "safe_exclusion_fraction": 0.7661870503597122,
+        "counts": {
+          "include": 40,
+          "exclude": 218,
+          "uncertain": 9,
+          "failed": 11
+        },
+        "matrix": {
+          "include": {
+            "include": 13,
+            "uncertain": 1,
+            "exclude": 5
+          },
+          "exclude": {
+            "include": 27,
+            "exclude": 213,
+            "uncertain": 8,
+            "failed": 11
+          }
+        },
+        "failures": 0.039568345323741004,
+        "known_cost": 0.8945344,
+        "per_document": 0.0032177496402877696,
+        "mean_seconds": 3.147763177698056,
+        "p95_seconds": 4.411481199989794
+      },
+      "references": 1082,
+      "located": 1082,
+      "initial_valid": 484,
+      "initial_json_valid": 484,
+      "submissions": 484,
+      "valid_json": 484,
+      "validated": 484
+    },
+    {
+      "phase": "test",
+      "mode": "C2",
+      "n": 500,
+      "accuracy": 0.72,
+      "precision": 0.875,
+      "recall": 0.5586854460093896,
+      "f1": 0.6819484240687679,
+      "coverage": 0.852,
+      "retained": 0.7699530516431925,
+      "false_exclusion": 0.2300469483568075,
+      "review": 0.148,
+      "review_n": 74,
+      "safe_exclusions": 241,
+      "safe_exclusion_fraction": 0.482,
+      "counts": {
+        "exclude": 290,
+        "include": 136,
+        "uncertain": 56,
+        "failed": 18
+      },
+      "matrix": {
+        "include": {
+          "include": 119,
+          "exclude": 49,
+          "failed": 2,
+          "uncertain": 43
+        },
+        "exclude": {
+          "exclude": 241,
+          "include": 17,
+          "uncertain": 13,
+          "failed": 16
+        }
+      },
+      "failures": 0.036,
+      "known_cost": 1.629644,
+      "per_document": 0.0032592880000000004,
+      "mean_seconds": 3.386208712200052,
+      "p95_seconds": 4.470781200012425,
+      "topics": {
+        "CD008803": {
+          "n": 50,
+          "accuracy": 0.8,
+          "precision": 0.7037037037037037,
+          "recall": 0.95,
+          "f1": 0.8085106382978723,
+          "coverage": 0.98,
+          "retained": 0.95,
+          "false_exclusion": 0.05,
+          "review": 0.02,
+          "review_n": 1,
+          "safe_exclusions": 21,
+          "safe_exclusion_fraction": 0.42,
+          "counts": {
+            "exclude": 22,
+            "include": 27,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 19,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 21,
+              "include": 8,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1528736,
+          "per_document": 0.003057472,
+          "mean_seconds": 3.1397153980017176,
+          "p95_seconds": 3.904534600005718
+        },
+        "CD009175": {
+          "n": 50,
+          "accuracy": 0.82,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "coverage": 0.84,
+          "retained": 0.95,
+          "false_exclusion": 0.05,
+          "review": 0.16,
+          "review_n": 8,
+          "safe_exclusions": 29,
+          "safe_exclusion_fraction": 0.58,
+          "counts": {
+            "exclude": 30,
+            "include": 12,
+            "failed": 2,
+            "uncertain": 6
+          },
+          "matrix": {
+            "include": {
+              "include": 12,
+              "failed": 2,
+              "uncertain": 5,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 29,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.0875032,
+          "per_document": 0.001750064,
+          "mean_seconds": 2.9097037600004114,
+          "p95_seconds": 4.107154800003627
+        },
+        "CD010213": {
+          "n": 50,
+          "accuracy": 0.84,
+          "precision": 0.84,
+          "recall": 0.9545454545454546,
+          "f1": 0.8936170212765957,
+          "coverage": 0.94,
+          "retained": 0.9545454545454546,
+          "false_exclusion": 0.045454545454545456,
+          "review": 0.06,
+          "review_n": 3,
+          "safe_exclusions": 21,
+          "safe_exclusion_fraction": 0.42,
+          "counts": {
+            "include": 25,
+            "exclude": 22,
+            "uncertain": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 21,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 21,
+              "uncertain": 3,
+              "include": 4
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1383148,
+          "per_document": 0.0027662959999999997,
+          "mean_seconds": 3.148357403999544,
+          "p95_seconds": 4.260712299990701
+        },
+        "CD010438": {
+          "n": 50,
+          "accuracy": 0.68,
+          "precision": 0.875,
+          "recall": 0.35,
+          "f1": 0.5,
+          "coverage": 0.88,
+          "retained": 0.55,
+          "false_exclusion": 0.45,
+          "review": 0.12,
+          "review_n": 6,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 36,
+            "include": 8,
+            "failed": 2,
+            "uncertain": 4
+          },
+          "matrix": {
+            "include": {
+              "exclude": 9,
+              "include": 7,
+              "uncertain": 4
+            },
+            "exclude": {
+              "exclude": 27,
+              "include": 1,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.0982656,
+          "per_document": 0.001965312,
+          "mean_seconds": 2.975326738000731,
+          "p95_seconds": 4.728900199988857
+        },
+        "CD010542": {
+          "n": 50,
+          "accuracy": 0.64,
+          "precision": 0.8333333333333334,
+          "recall": 0.2631578947368421,
+          "f1": 0.4,
+          "coverage": 0.76,
+          "retained": 0.7368421052631579,
+          "false_exclusion": 0.2631578947368421,
+          "review": 0.24,
+          "review_n": 12,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 32,
+            "uncertain": 11,
+            "include": 6,
+            "failed": 1
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 9,
+              "exclude": 5,
+              "include": 5
+            },
+            "exclude": {
+              "exclude": 27,
+              "uncertain": 2,
+              "failed": 1,
+              "include": 1
+            }
+          },
+          "failures": 0.02,
+          "known_cost": 0.161386,
+          "per_document": 0.00322772,
+          "mean_seconds": 3.1381675919995176,
+          "p95_seconds": 4.6212890000024345
+        },
+        "CD010653": {
+          "n": 50,
+          "accuracy": 0.74,
+          "precision": 0.9090909090909091,
+          "recall": 0.47619047619047616,
+          "f1": 0.625,
+          "coverage": 0.86,
+          "retained": 0.7619047619047619,
+          "false_exclusion": 0.23809523809523808,
+          "review": 0.14,
+          "review_n": 7,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 32,
+            "uncertain": 7,
+            "include": 11
+          },
+          "matrix": {
+            "include": {
+              "exclude": 5,
+              "uncertain": 6,
+              "include": 10
+            },
+            "exclude": {
+              "exclude": 27,
+              "uncertain": 1,
+              "include": 1
+            }
+          },
+          "failures": 0.0,
+          "known_cost": 0.1297356,
+          "per_document": 0.0025947120000000003,
+          "mean_seconds": 3.001390459997929,
+          "p95_seconds": 4.318212299986044
+        },
+        "CD010680": {
+          "n": 50,
+          "accuracy": 0.58,
+          "precision": 1.0,
+          "recall": 0.22727272727272727,
+          "f1": 0.37037037037037035,
+          "coverage": 0.74,
+          "retained": 0.6363636363636364,
+          "false_exclusion": 0.36363636363636365,
+          "review": 0.26,
+          "review_n": 13,
+          "safe_exclusions": 24,
+          "safe_exclusion_fraction": 0.48,
+          "counts": {
+            "exclude": 32,
+            "uncertain": 11,
+            "failed": 2,
+            "include": 5
+          },
+          "matrix": {
+            "include": {
+              "exclude": 8,
+              "uncertain": 9,
+              "include": 5
+            },
+            "exclude": {
+              "exclude": 24,
+              "uncertain": 2,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.0927316,
+          "per_document": 0.001854632,
+          "mean_seconds": 2.8176411040016682,
+          "p95_seconds": 3.745746600005077
+        },
+        "CD010705": {
+          "n": 50,
+          "accuracy": 0.92,
+          "precision": 1.0,
+          "recall": 0.9523809523809523,
+          "f1": 0.975609756097561,
+          "coverage": 0.94,
+          "retained": 0.9523809523809523,
+          "false_exclusion": 0.047619047619047616,
+          "review": 0.06,
+          "review_n": 3,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 27,
+            "include": 20,
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 20,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 26,
+              "failed": 3
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.14567839999999999,
+          "per_document": 0.0029135679999999996,
+          "mean_seconds": 2.8750319139979545,
+          "p95_seconds": 3.912484200001927
+        },
+        "CD011431": {
+          "n": 50,
+          "accuracy": 0.54,
+          "precision": 0.9,
+          "recall": 0.34615384615384615,
+          "f1": 0.5,
+          "coverage": 0.74,
+          "retained": 0.6538461538461539,
+          "false_exclusion": 0.34615384615384615,
+          "review": 0.26,
+          "review_n": 13,
+          "safe_exclusions": 18,
+          "safe_exclusion_fraction": 0.36,
+          "counts": {
+            "uncertain": 11,
+            "include": 10,
+            "exclude": 27,
+            "failed": 2
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 8,
+              "include": 9,
+              "exclude": 9
+            },
+            "exclude": {
+              "exclude": 18,
+              "include": 1,
+              "uncertain": 3,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.10884,
+          "per_document": 0.0021768,
+          "mean_seconds": 2.9753114260011353,
+          "p95_seconds": 4.107496899989201
+        },
+        "CD012165": {
+          "n": 50,
+          "accuracy": 0.64,
+          "precision": 0.9166666666666666,
+          "recall": 0.5,
+          "f1": 0.6470588235294118,
+          "coverage": 0.84,
+          "retained": 0.5909090909090909,
+          "false_exclusion": 0.4090909090909091,
+          "review": 0.16,
+          "review_n": 8,
+          "safe_exclusions": 21,
+          "safe_exclusion_fraction": 0.42,
+          "counts": {
+            "exclude": 30,
+            "include": 12,
+            "failed": 6,
+            "uncertain": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 11,
+              "exclude": 9,
+              "uncertain": 2
+            },
+            "exclude": {
+              "exclude": 21,
+              "failed": 6,
+              "include": 1
+            }
+          },
+          "failures": 0.12,
+          "known_cost": 0.5143152,
+          "per_document": 0.010286304,
+          "mean_seconds": 6.881441325999913,
+          "p95_seconds": 27.330547199991997
+        }
+      },
+      "natural": {
+        "n": 278,
+        "accuracy": 0.8201438848920863,
+        "precision": 0.39285714285714285,
+        "recall": 0.5789473684210527,
+        "f1": 0.46808510638297873,
+        "coverage": 0.8884892086330936,
+        "retained": 0.8947368421052632,
+        "false_exclusion": 0.10526315789473684,
+        "review": 0.11151079136690648,
+        "review_n": 31,
+        "safe_exclusions": 217,
+        "safe_exclusion_fraction": 0.7805755395683454,
+        "counts": {
+          "exclude": 219,
+          "include": 28,
+          "uncertain": 17,
+          "failed": 14
+        },
+        "matrix": {
+          "include": {
+            "include": 11,
+            "uncertain": 6,
+            "exclude": 2
+          },
+          "exclude": {
+            "exclude": 217,
+            "include": 17,
+            "uncertain": 11,
+            "failed": 14
+          }
+        },
+        "failures": 0.050359712230215826,
+        "known_cost": 0.872408,
+        "per_document": 0.003138158273381295,
+        "mean_seconds": 3.549122291366991,
+        "p95_seconds": 4.673893500003032
+      },
+      "references": 1165,
+      "located": 1165,
+      "initial_valid": 482,
+      "initial_json_valid": 482,
+      "submissions": 482,
+      "valid_json": 482,
+      "validated": 482
+    },
+    {
+      "phase": "test",
+      "mode": "all",
+      "n": 500,
+      "accuracy": 0.746,
+      "precision": 0.8536585365853658,
+      "recall": 0.6572769953051644,
+      "f1": 0.7427055702917772,
+      "coverage": 0.888,
+      "retained": 0.7793427230046949,
+      "false_exclusion": 0.22065727699530516,
+      "review": 0.112,
+      "review_n": 56,
+      "safe_exclusions": 233,
+      "safe_exclusion_fraction": 0.466,
+      "counts": {
+        "include": 164,
+        "exclude": 280,
+        "failed": 30,
+        "uncertain": 26
+      },
+      "matrix": {
+        "include": {
+          "include": 140,
+          "exclude": 47,
+          "failed": 9,
+          "uncertain": 17
+        },
+        "exclude": {
+          "include": 24,
+          "exclude": 233,
+          "failed": 21,
+          "uncertain": 9
+        }
+      },
+      "failures": 0.06,
+      "known_cost": 2.5819628,
+      "per_document": 0.0051639256,
+      "mean_seconds": 5.1338850671997065,
+      "p95_seconds": 6.527678399987053,
+      "topics": {
+        "CD008803": {
+          "n": 50,
+          "accuracy": 0.7,
+          "precision": 0.6296296296296297,
+          "recall": 0.85,
+          "f1": 0.723404255319149,
+          "coverage": 0.94,
+          "retained": 0.9,
+          "false_exclusion": 0.1,
+          "review": 0.06,
+          "review_n": 3,
+          "safe_exclusions": 18,
+          "safe_exclusion_fraction": 0.36,
+          "counts": {
+            "include": 27,
+            "exclude": 20,
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 17,
+              "exclude": 2,
+              "failed": 1
+            },
+            "exclude": {
+              "include": 10,
+              "exclude": 18,
+              "failed": 2
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.2398464,
+          "per_document": 0.004796928,
+          "mean_seconds": 5.010033918000408,
+          "p95_seconds": 6.226749800000107
+        },
+        "CD009175": {
+          "n": 50,
+          "accuracy": 0.8,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777778,
+          "coverage": 0.86,
+          "retained": 0.95,
+          "false_exclusion": 0.05,
+          "review": 0.14,
+          "review_n": 7,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 27,
+            "include": 16,
+            "failed": 3,
+            "uncertain": 4
+          },
+          "matrix": {
+            "include": {
+              "include": 14,
+              "failed": 2,
+              "exclude": 1,
+              "uncertain": 3
+            },
+            "exclude": {
+              "exclude": 26,
+              "include": 2,
+              "failed": 1,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.1428848,
+          "per_document": 0.0028576960000000003,
+          "mean_seconds": 4.5753201159997845,
+          "p95_seconds": 5.859588100021938
+        },
+        "CD010213": {
+          "n": 50,
+          "accuracy": 0.8,
+          "precision": 0.8,
+          "recall": 0.9090909090909091,
+          "f1": 0.851063829787234,
+          "coverage": 0.92,
+          "retained": 0.9545454545454546,
+          "false_exclusion": 0.045454545454545456,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 20,
+          "safe_exclusion_fraction": 0.4,
+          "counts": {
+            "include": 25,
+            "exclude": 21,
+            "failed": 3,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 20,
+              "exclude": 1,
+              "failed": 1
+            },
+            "exclude": {
+              "exclude": 20,
+              "failed": 2,
+              "include": 5,
+              "uncertain": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.217068,
+          "per_document": 0.00434136,
+          "mean_seconds": 4.838639757998753,
+          "p95_seconds": 5.790643800020916
+        },
+        "CD010438": {
+          "n": 50,
+          "accuracy": 0.76,
+          "precision": 0.8666666666666667,
+          "recall": 0.65,
+          "f1": 0.7428571428571429,
+          "coverage": 0.92,
+          "retained": 0.7,
+          "false_exclusion": 0.3,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 31,
+            "include": 15,
+            "failed": 3,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "exclude": 6,
+              "include": 13,
+              "uncertain": 1
+            },
+            "exclude": {
+              "exclude": 25,
+              "include": 2,
+              "failed": 3
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.1586692,
+          "per_document": 0.003173384,
+          "mean_seconds": 4.4797665179992325,
+          "p95_seconds": 5.73284449998755
+        },
+        "CD010542": {
+          "n": 50,
+          "accuracy": 0.62,
+          "precision": 0.8333333333333334,
+          "recall": 0.2631578947368421,
+          "f1": 0.4,
+          "coverage": 0.76,
+          "retained": 0.6842105263157895,
+          "false_exclusion": 0.3157894736842105,
+          "review": 0.24,
+          "review_n": 12,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 32,
+            "uncertain": 9,
+            "include": 6,
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "uncertain": 7,
+              "exclude": 6,
+              "include": 5,
+              "failed": 1
+            },
+            "exclude": {
+              "exclude": 26,
+              "uncertain": 2,
+              "failed": 2,
+              "include": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.2512916,
+          "per_document": 0.005025832,
+          "mean_seconds": 4.566703270001454,
+          "p95_seconds": 5.303111000015633
+        },
+        "CD010653": {
+          "n": 50,
+          "accuracy": 0.82,
+          "precision": 0.9375,
+          "recall": 0.7142857142857143,
+          "f1": 0.8108108108108109,
+          "coverage": 0.92,
+          "retained": 0.8095238095238095,
+          "false_exclusion": 0.19047619047619047,
+          "review": 0.08,
+          "review_n": 4,
+          "safe_exclusions": 26,
+          "safe_exclusion_fraction": 0.52,
+          "counts": {
+            "exclude": 30,
+            "failed": 3,
+            "include": 16,
+            "uncertain": 1
+          },
+          "matrix": {
+            "include": {
+              "include": 15,
+              "uncertain": 1,
+              "exclude": 4,
+              "failed": 1
+            },
+            "exclude": {
+              "exclude": 26,
+              "failed": 2,
+              "include": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.2022856,
+          "per_document": 0.004045712,
+          "mean_seconds": 4.572616651998833,
+          "p95_seconds": 5.709361199988052
+        },
+        "CD010680": {
+          "n": 50,
+          "accuracy": 0.72,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "coverage": 0.88,
+          "retained": 0.6363636363636364,
+          "false_exclusion": 0.36363636363636365,
+          "review": 0.12,
+          "review_n": 6,
+          "safe_exclusions": 25,
+          "safe_exclusion_fraction": 0.5,
+          "counts": {
+            "exclude": 33,
+            "failed": 2,
+            "uncertain": 4,
+            "include": 11
+          },
+          "matrix": {
+            "include": {
+              "exclude": 8,
+              "failed": 1,
+              "include": 11,
+              "uncertain": 2
+            },
+            "exclude": {
+              "exclude": 25,
+              "uncertain": 2,
+              "failed": 1
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.1541844,
+          "per_document": 0.003083688,
+          "mean_seconds": 4.691327959996998,
+          "p95_seconds": 5.744484099996043
+        },
+        "CD010705": {
+          "n": 50,
+          "accuracy": 0.94,
+          "precision": 1.0,
+          "recall": 0.9523809523809523,
+          "f1": 0.975609756097561,
+          "coverage": 0.96,
+          "retained": 0.9523809523809523,
+          "false_exclusion": 0.047619047619047616,
+          "review": 0.04,
+          "review_n": 2,
+          "safe_exclusions": 27,
+          "safe_exclusion_fraction": 0.54,
+          "counts": {
+            "exclude": 28,
+            "include": 20,
+            "failed": 2
+          },
+          "matrix": {
+            "include": {
+              "include": 20,
+              "exclude": 1
+            },
+            "exclude": {
+              "exclude": 27,
+              "failed": 2
+            }
+          },
+          "failures": 0.04,
+          "known_cost": 0.2388132,
+          "per_document": 0.004776264,
+          "mean_seconds": 4.847692481999984,
+          "p95_seconds": 6.0704454999940936
+        },
+        "CD011431": {
+          "n": 50,
+          "accuracy": 0.6,
+          "precision": 0.8571428571428571,
+          "recall": 0.46153846153846156,
+          "f1": 0.6,
+          "coverage": 0.82,
+          "retained": 0.6538461538461539,
+          "false_exclusion": 0.34615384615384615,
+          "review": 0.18,
+          "review_n": 9,
+          "safe_exclusions": 18,
+          "safe_exclusion_fraction": 0.36,
+          "counts": {
+            "include": 14,
+            "exclude": 27,
+            "uncertain": 6,
+            "failed": 3
+          },
+          "matrix": {
+            "include": {
+              "include": 12,
+              "exclude": 9,
+              "uncertain": 3,
+              "failed": 2
+            },
+            "exclude": {
+              "exclude": 18,
+              "include": 2,
+              "uncertain": 3,
+              "failed": 1
+            }
+          },
+          "failures": 0.06,
+          "known_cost": 0.1774344,
+          "per_document": 0.003548688,
+          "mean_seconds": 4.888356985999853,
+          "p95_seconds": 6.13975540001411
+        },
+        "CD012165": {
+          "n": 50,
+          "accuracy": 0.7,
+          "precision": 0.9285714285714286,
+          "recall": 0.5909090909090909,
+          "f1": 0.7222222222222222,
+          "coverage": 0.9,
+          "retained": 0.5909090909090909,
+          "false_exclusion": 0.4090909090909091,
+          "review": 0.1,
+          "review_n": 5,
+          "safe_exclusions": 22,
+          "safe_exclusion_fraction": 0.44,
+          "counts": {
+            "exclude": 31,
+            "include": 14,
+            "failed": 5
+          },
+          "matrix": {
+            "include": {
+              "include": 13,
+              "exclude": 9
+            },
+            "exclude": {
+              "exclude": 22,
+              "failed": 5,
+              "include": 1
+            }
+          },
+          "failures": 0.1,
+          "known_cost": 0.7994852,
+          "per_document": 0.015989704,
+          "mean_seconds": 8.86839301200176,
+          "p95_seconds": 28.88341599999694
+        }
+      },
+      "natural": {
+        "n": 278,
+        "accuracy": 0.7949640287769785,
+        "precision": 0.3333333333333333,
+        "recall": 0.631578947368421,
+        "f1": 0.43636363636363634,
+        "coverage": 0.8992805755395683,
+        "retained": 0.7368421052631579,
+        "false_exclusion": 0.2631578947368421,
+        "review": 0.10071942446043165,
+        "review_n": 28,
+        "safe_exclusions": 209,
+        "safe_exclusion_fraction": 0.7517985611510791,
+        "counts": {
+          "include": 36,
+          "exclude": 214,
+          "failed": 19,
+          "uncertain": 9
+        },
+        "matrix": {
+          "include": {
+            "include": 12,
+            "uncertain": 2,
+            "exclude": 5
+          },
+          "exclude": {
+            "include": 24,
+            "exclude": 209,
+            "failed": 19,
+            "uncertain": 7
+          }
+        },
+        "failures": 0.0683453237410072,
+        "known_cost": 1.3913224,
+        "per_document": 0.005004756834532374,
+        "mean_seconds": 5.258456578417916,
+        "p95_seconds": 6.930957799981115
+      },
+      "references": 1034,
+      "located": 1034,
+      "initial_valid": 484,
+      "initial_json_valid": 484,
+      "submissions": 954,
+      "valid_json": 954,
+      "validated": 470
+    }
+  ],
+  "paired": [
+    {
+      "mode": "A",
+      "against": "B",
+      "pairs": 500,
+      "recall_delta": -0.28169014084507044,
+      "cluster_ci": [
+        -0.38028169014084506,
+        -0.19457013574660634
+      ]
+    },
+    {
+      "mode": "C2",
+      "against": "B",
+      "pairs": 500,
+      "recall_delta": -0.1643192488262911,
+      "cluster_ci": [
+        -0.248868778280543,
+        -0.09090909090909091
+      ]
+    },
+    {
+      "mode": "all",
+      "against": "B",
+      "pairs": 500,
+      "recall_delta": -0.06572769953051644,
+      "cluster_ci": [
+        -0.0970873786407767,
+        -0.03414634146341464
+      ]
+    }
+  ],
+  "stability": {
+    "A": {
+      "n": 50,
+      "same": 46
+    },
+    "B": {
+      "n": 50,
+      "same": 45
+    },
+    "C2": {
+      "n": 50,
+      "same": 44
+    },
+    "all": {
+      "n": 50,
+      "same": 43
+    }
+  },
+  "cost": {
+    "v2_known": 4.9860544,
+    "v2_unknown_reserve": 0.4545488,
+    "v3_known": 8.1483772,
+    "v3_unknown_reserve": 1.1720864,
+    "input": 9734944,
+    "output": 180211,
+    "requests": 4800,
+    "unknown": 82,
+    "remaining": 10.6795364,
+    "cumulative_remaining": 15.2389332,
+    "bill_verified": null
+  },
+  "D": "all"
+}

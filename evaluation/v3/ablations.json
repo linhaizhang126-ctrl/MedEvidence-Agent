@@ -1,0 +1,980 @@
+[
+  {
+    "id": "CD007427-15908528",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-15908528",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-15908528",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-15908528",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-15908528",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-15908528",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16136598",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16156467",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16493175",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-16915978",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD007427-19843625",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10949385",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-10960635",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-11726118",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-14675684",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-17229459",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-18540292",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008054-8018325",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17823640",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-17876597",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008081-22004576",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15228812",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15461206",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-15779164",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "json_repair",
+    "enabled": true,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "json_repair",
+    "enabled": false,
+    "outcome": "JSONDecodeError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "schema",
+    "enabled": true,
+    "outcome": "ValidationError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "schema",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "bounds",
+    "enabled": true,
+    "outcome": "ValueError",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "id": "CD008122-1720420",
+    "module": "bounds",
+    "enabled": false,
+    "outcome": "accepted",
+    "cost": 0,
+    "source": "controlled replay of real development responses"
+  },
+  {
+    "module": "checkpoint",
+    "enabled": true,
+    "rows": 3,
+    "stage": "review",
+    "first_item_calls": 1,
+    "cost": 0,
+    "source": "controlled production workflow"
+  },
+  {
+    "module": "checkpoint",
+    "enabled": false,
+    "rows": 3,
+    "stage": "review",
+    "first_item_calls": 2,
+    "cost": 0,
+    "source": "controlled production workflow"
+  }
+]

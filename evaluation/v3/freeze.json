@@ -1,0 +1,20 @@
+{
+  "files": {
+    "evaluation/v3_run.py": "15e835c7209f0158a34e7322dea46b1cfa6e342a461658aac141141ac39ba77a",
+    "evaluation/v3_data.py": "1fb368aeb8c885ef55060bbdfe1f01f7f96faf4f44362666e4b31ef004a6fa69",
+    "evaluation/v2_run.py": "ad7d0d32b539b12e976464d23e82e2812c7a41d42626008a7d2094cfb0cf801f",
+    "evaluation/v2_transport.py": "684abd4425b3805a10b660b3ce6e44ead240eff089d9b3e2ce62b69e8b107c7f",
+    "evaluation/v3_audit.py": "6fc6c92c22a46523bd1816633f5d75014a94e9c74c4074174ecd1d6eb8b321cb",
+    "evaluation/v3_metrics.py": "61391162830385acf43a1edfbab4ae81ec9d59384d570422c91825fd764d4912",
+    "evidence/screening.py": "e02e284d08eda48caa616724e2caa0751f1c24d0455dee612cf53103ac2d039d",
+    "evidence/v3_screen.py": "9295ceeface13c99c9ce6bb4bee4cde309ad028beff712edbd38042cf6e6df99",
+    "evaluation/v3/split.json": "05eb0e62bc05210c6e94689588faaba4c1dfa6cdacdab5364fea68ff608b14cf",
+    "evaluation/private/v3/records.json": "b5e9bd2ee95f1338a360806e10d9b9b2d046c055edca561e251a8f1a5a042466",
+    "requirements.txt": "101bc7e262349d138e539e1b09ee175c62b23c18c523801c74ffd6399371f56f"
+  },
+  "model": "qwen-plus-2025-12-01",
+  "D": "all",
+  "metrics": "all attempts; include recall, F1, retained positive via review queue, review workload, paired per-topic bootstrap",
+  "temperature": 0,
+  "output": 512
+}

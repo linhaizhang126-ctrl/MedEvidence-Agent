@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "CD012165-15121605",
+    "pmid": "15121605",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-16096323",
+    "pmid": "16096323",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-10565266",
+    "pmid": "10565266",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-16412733",
+    "pmid": "16412733",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-16436330",
+    "pmid": "16436330",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-1255648",
+    "pmid": "1255648",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-17547085",
+    "pmid": "17547085",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-21269709",
+    "pmid": "21269709",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-17509205",
+    "pmid": "17509205",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-7843438",
+    "pmid": "7843438",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-15053067",
+    "pmid": "15053067",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-17531993",
+    "pmid": "17531993",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-25788566",
+    "pmid": "25788566",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-26349392",
+    "pmid": "26349392",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-24246920",
+    "pmid": "24246920",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-9648012",
+    "pmid": "9648012",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-15764806",
+    "pmid": "15764806",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-20386105",
+    "pmid": "20386105",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-19443868",
+    "pmid": "19443868",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-17581422",
+    "pmid": "17581422",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-17203179",
+    "pmid": "17203179",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-22640788",
+    "pmid": "22640788",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-6436060",
+    "pmid": "6436060",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-21844977",
+    "pmid": "21844977",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-18367178",
+    "pmid": "18367178",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-12571436",
+    "pmid": "12571436",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-11553860",
+    "pmid": "11553860",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD012165-24133578",
+    "pmid": "24133578",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-24939730",
+    "pmid": "24939730",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-18060940",
+    "pmid": "18060940",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-21165744",
+    "pmid": "21165744",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-16224594",
+    "pmid": "16224594",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-15705625",
+    "pmid": "15705625",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-10593386",
+    "pmid": "10593386",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-18456668",
+    "pmid": "18456668",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-24070183",
+    "pmid": "24070183",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-20569098",
+    "pmid": "20569098",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-17913968",
+    "pmid": "17913968",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-22717347",
+    "pmid": "22717347",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-11383925",
+    "pmid": "11383925",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-9251951",
+    "pmid": "9251951",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-17000646",
+    "pmid": "17000646",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-11804955",
+    "pmid": "11804955",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-22648251",
+    "pmid": "22648251",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-23450049",
+    "pmid": "23450049",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-23545836",
+    "pmid": "23545836",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-11239529",
+    "pmid": "11239529",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-9623791",
+    "pmid": "9623791",
+    "review": "CD012165",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-17697575",
+    "pmid": "17697575",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD012165-20191835",
+    "pmid": "20191835",
+    "review": "CD012165",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-138962",
+    "pmid": "138962",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-16498155",
+    "pmid": "16498155",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-15583737",
+    "pmid": "15583737",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-21138569",
+    "pmid": "21138569",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-19408191",
+    "pmid": "19408191",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-2073680",
+    "pmid": "2073680",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-17061082",
+    "pmid": "17061082",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-18393146",
+    "pmid": "18393146",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-19476923",
+    "pmid": "19476923",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-22044540",
+    "pmid": "22044540",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-9263112",
+    "pmid": "9263112",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-20402168",
+    "pmid": "20402168",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-23256818",
+    "pmid": "23256818",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-14633255",
+    "pmid": "14633255",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-22968255",
+    "pmid": "22968255",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-3296855",
+    "pmid": "3296855",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-6680179",
+    "pmid": "6680179",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-20667439",
+    "pmid": "20667439",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-24383",
+    "pmid": "24383",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-138455",
+    "pmid": "138455",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-1523742",
+    "pmid": "1523742",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-10048893",
+    "pmid": "10048893",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-3196810",
+    "pmid": "3196810",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010438-20551273",
+    "pmid": "20551273",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-22743373",
+    "pmid": "22743373",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-22519961",
+    "pmid": "22519961",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-22547997",
+    "pmid": "22547997",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-15761339",
+    "pmid": "15761339",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21467918",
+    "pmid": "21467918",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-20466110",
+    "pmid": "20466110",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-23351534",
+    "pmid": "23351534",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21918164",
+    "pmid": "21918164",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-23176206",
+    "pmid": "23176206",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-19359945",
+    "pmid": "19359945",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-23354228",
+    "pmid": "23354228",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-603216",
+    "pmid": "603216",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21899867",
+    "pmid": "21899867",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-22846941",
+    "pmid": "22846941",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21790635",
+    "pmid": "21790635",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-18376174",
+    "pmid": "18376174",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21412912",
+    "pmid": "21412912",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-23301972",
+    "pmid": "23301972",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-21655681",
+    "pmid": "21655681",
+    "review": "CD010438",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-19192750",
+    "pmid": "19192750",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-19146374",
+    "pmid": "19146374",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-7618714",
+    "pmid": "7618714",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-15008334",
+    "pmid": "15008334",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-9407676",
+    "pmid": "9407676",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-8012494",
+    "pmid": "8012494",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010438-12680493",
+    "pmid": "12680493",
+    "review": "CD010438",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23317962",
+    "pmid": "23317962",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-24056651",
+    "pmid": "24056651",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-16825346",
+    "pmid": "16825346",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-17021094",
+    "pmid": "17021094",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-24172155",
+    "pmid": "24172155",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-23267627",
+    "pmid": "23267627",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-24429319",
+    "pmid": "24429319",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-22267773",
+    "pmid": "22267773",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-19634711",
+    "pmid": "19634711",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-19017457",
+    "pmid": "19017457",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-21602133",
+    "pmid": "21602133",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20554815",
+    "pmid": "20554815",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20852939",
+    "pmid": "20852939",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-22361762",
+    "pmid": "22361762",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20487620",
+    "pmid": "20487620",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-21632897",
+    "pmid": "21632897",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-21562102",
+    "pmid": "21562102",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-19621606",
+    "pmid": "19621606",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20937190",
+    "pmid": "20937190",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-22808802",
+    "pmid": "22808802",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-22086621",
+    "pmid": "22086621",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-23392466",
+    "pmid": "23392466",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20187922",
+    "pmid": "20187922",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-23782980",
+    "pmid": "23782980",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-23166667",
+    "pmid": "23166667",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-21333101",
+    "pmid": "21333101",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-19401789",
+    "pmid": "19401789",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-21575302",
+    "pmid": "21575302",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-20573868",
+    "pmid": "20573868",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-19520715",
+    "pmid": "19520715",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010705-23214120",
+    "pmid": "23214120",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22698869",
+    "pmid": "22698869",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23152552",
+    "pmid": "23152552",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22378910",
+    "pmid": "22378910",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22075597",
+    "pmid": "22075597",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-19386845",
+    "pmid": "19386845",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22390880",
+    "pmid": "22390880",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22236854",
+    "pmid": "22236854",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-20335420",
+    "pmid": "20335420",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23087027",
+    "pmid": "23087027",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23159109",
+    "pmid": "23159109",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-24029194",
+    "pmid": "24029194",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23658272",
+    "pmid": "23658272",
+    "review": "CD010705",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-23467605",
+    "pmid": "23467605",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22972826",
+    "pmid": "22972826",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-16825369",
+    "pmid": "16825369",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-19146757",
+    "pmid": "19146757",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-18926042",
+    "pmid": "18926042",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-22301019",
+    "pmid": "22301019",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010705-21922778",
+    "pmid": "21922778",
+    "review": "CD010705",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22609320",
+    "pmid": "22609320",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19725892",
+    "pmid": "19725892",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-16865773",
+    "pmid": "16865773",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20704691",
+    "pmid": "20704691",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-21062388",
+    "pmid": "21062388",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18985805",
+    "pmid": "18985805",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18673426",
+    "pmid": "18673426",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-22512436",
+    "pmid": "22512436",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-21321842",
+    "pmid": "21321842",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18995217",
+    "pmid": "18995217",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19124923",
+    "pmid": "19124923",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20001156",
+    "pmid": "20001156",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-22864589",
+    "pmid": "22864589",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19337635",
+    "pmid": "19337635",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18930329",
+    "pmid": "18930329",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20731129",
+    "pmid": "20731129",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20361076",
+    "pmid": "20361076",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-22302243",
+    "pmid": "22302243",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19308312",
+    "pmid": "19308312",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19482565",
+    "pmid": "19482565",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20969464",
+    "pmid": "20969464",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18973849",
+    "pmid": "18973849",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-19005758",
+    "pmid": "19005758",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-21608066",
+    "pmid": "21608066",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18528937",
+    "pmid": "18528937",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18568136",
+    "pmid": "18568136",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-17030451",
+    "pmid": "17030451",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-21071307",
+    "pmid": "21071307",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-20101745",
+    "pmid": "20101745",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18184025",
+    "pmid": "18184025",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-22239521",
+    "pmid": "22239521",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-21129129",
+    "pmid": "21129129",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010542-18397389",
+    "pmid": "18397389",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-19887952",
+    "pmid": "19887952",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22416182",
+    "pmid": "22416182",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-18705692",
+    "pmid": "18705692",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-20104185",
+    "pmid": "20104185",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22521355",
+    "pmid": "22521355",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22173167",
+    "pmid": "22173167",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-16886917",
+    "pmid": "16886917",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-21168459",
+    "pmid": "21168459",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-19610141",
+    "pmid": "19610141",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-19346784",
+    "pmid": "19346784",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-21068129",
+    "pmid": "21068129",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-18691352",
+    "pmid": "18691352",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22239518",
+    "pmid": "22239518",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-22408151",
+    "pmid": "22408151",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-17255218",
+    "pmid": "17255218",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-21779759",
+    "pmid": "21779759",
+    "review": "CD010542",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010542-19322509",
+    "pmid": "19322509",
+    "review": "CD010542",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-24627143",
+    "pmid": "24627143",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-24922327",
+    "pmid": "24922327",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-12819980",
+    "pmid": "12819980",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-17162903",
+    "pmid": "17162903",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-21037496",
+    "pmid": "21037496",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23176075",
+    "pmid": "23176075",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-19855292",
+    "pmid": "19855292",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23429414",
+    "pmid": "23429414",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-20635810",
+    "pmid": "20635810",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-2499071",
+    "pmid": "2499071",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-21654510",
+    "pmid": "21654510",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-6205420",
+    "pmid": "6205420",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23519885",
+    "pmid": "23519885",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-16209463",
+    "pmid": "16209463",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-17554482",
+    "pmid": "17554482",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-22864028",
+    "pmid": "22864028",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-21333870",
+    "pmid": "21333870",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-11039735",
+    "pmid": "11039735",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-24882955",
+    "pmid": "24882955",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-24429278",
+    "pmid": "24429278",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-17228757",
+    "pmid": "17228757",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-12045046",
+    "pmid": "12045046",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-20300766",
+    "pmid": "20300766",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-20554616",
+    "pmid": "20554616",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-22684903",
+    "pmid": "22684903",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-21799043",
+    "pmid": "21799043",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23741818",
+    "pmid": "23741818",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-18854690",
+    "pmid": "18854690",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-9893589",
+    "pmid": "9893589",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23510042",
+    "pmid": "23510042",
+    "review": "CD008803",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD008803-23810475",
+    "pmid": "23810475",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-25194230",
+    "pmid": "25194230",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-20577117",
+    "pmid": "20577117",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-23777476",
+    "pmid": "23777476",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-20930859",
+    "pmid": "20930859",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-22595933",
+    "pmid": "22595933",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-24492506",
+    "pmid": "24492506",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-17459481",
+    "pmid": "17459481",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-23818227",
+    "pmid": "23818227",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-23722389",
+    "pmid": "23722389",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-16292656",
+    "pmid": "16292656",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-19797208",
+    "pmid": "19797208",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-24716836",
+    "pmid": "24716836",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-17632313",
+    "pmid": "17632313",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-20851372",
+    "pmid": "20851372",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-25148790",
+    "pmid": "25148790",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-20520570",
+    "pmid": "20520570",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-22668975",
+    "pmid": "22668975",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-21377735",
+    "pmid": "21377735",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD008803-23462754",
+    "pmid": "23462754",
+    "review": "CD008803",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-16007666",
+    "pmid": "16007666",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-17632995",
+    "pmid": "17632995",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-7604555",
+    "pmid": "7604555",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-18326928",
+    "pmid": "18326928",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-9101933",
+    "pmid": "9101933",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-24727877",
+    "pmid": "24727877",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-25047016",
+    "pmid": "25047016",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-27220792",
+    "pmid": "27220792",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-25855974",
+    "pmid": "25855974",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-20638156",
+    "pmid": "20638156",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-2562514",
+    "pmid": "2562514",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-10672839",
+    "pmid": "10672839",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-9376087",
+    "pmid": "9376087",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-7172648",
+    "pmid": "7172648",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-12479711",
+    "pmid": "12479711",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-21948491",
+    "pmid": "21948491",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-20016434",
+    "pmid": "20016434",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-9383346",
+    "pmid": "9383346",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-12975504",
+    "pmid": "12975504",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-7514507",
+    "pmid": "7514507",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-14755996",
+    "pmid": "14755996",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-24962475",
+    "pmid": "24962475",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-16186667",
+    "pmid": "16186667",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-23669473",
+    "pmid": "23669473",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-15871069",
+    "pmid": "15871069",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-14562987",
+    "pmid": "14562987",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-21535199",
+    "pmid": "21535199",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-21737904",
+    "pmid": "21737904",
+    "review": "CD010213",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010213-14526668",
+    "pmid": "14526668",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-10100786",
+    "pmid": "10100786",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17427217",
+    "pmid": "17427217",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17114547",
+    "pmid": "17114547",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-24705763",
+    "pmid": "24705763",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-9512275",
+    "pmid": "9512275",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-20127242",
+    "pmid": "20127242",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-23167591",
+    "pmid": "23167591",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-11145297",
+    "pmid": "11145297",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17643700",
+    "pmid": "17643700",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-23023447",
+    "pmid": "23023447",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-578902",
+    "pmid": "578902",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17440790",
+    "pmid": "17440790",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-25792386",
+    "pmid": "25792386",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-19968612",
+    "pmid": "19968612",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17848678",
+    "pmid": "17848678",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17659551",
+    "pmid": "17659551",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-21602734",
+    "pmid": "21602734",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-14526670",
+    "pmid": "14526670",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-24938521",
+    "pmid": "24938521",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17589929",
+    "pmid": "17589929",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010213-17350894",
+    "pmid": "17350894",
+    "review": "CD010213",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-20920328",
+    "pmid": "20920328",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21503496",
+    "pmid": "21503496",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-22377962",
+    "pmid": "22377962",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-16553923",
+    "pmid": "16553923",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-22128640",
+    "pmid": "22128640",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-12766332",
+    "pmid": "12766332",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-12387772",
+    "pmid": "12387772",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-19595360",
+    "pmid": "19595360",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-16954261",
+    "pmid": "16954261",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-23339668",
+    "pmid": "23339668",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-19270300",
+    "pmid": "19270300",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-16711337",
+    "pmid": "16711337",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-17785155",
+    "pmid": "17785155",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21118927",
+    "pmid": "21118927",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-20337134",
+    "pmid": "20337134",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21801345",
+    "pmid": "21801345",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-16259289",
+    "pmid": "16259289",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-23347727",
+    "pmid": "23347727",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21491742",
+    "pmid": "21491742",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-22182735",
+    "pmid": "22182735",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-23497188",
+    "pmid": "23497188",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-18302850",
+    "pmid": "18302850",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21860139",
+    "pmid": "21860139",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-15000725",
+    "pmid": "15000725",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-3045377",
+    "pmid": "3045377",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-10072131",
+    "pmid": "10072131",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-19038063",
+    "pmid": "19038063",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-21349623",
+    "pmid": "21349623",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD011431-18163135",
+    "pmid": "18163135",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-11411942",
+    "pmid": "11411942",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-9444000",
+    "pmid": "9444000",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-18383801",
+    "pmid": "18383801",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-18165483",
+    "pmid": "18165483",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-12632146",
+    "pmid": "12632146",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-19187517",
+    "pmid": "19187517",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-15255320",
+    "pmid": "15255320",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-14516298",
+    "pmid": "14516298",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-20046179",
+    "pmid": "20046179",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-17360871",
+    "pmid": "17360871",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-19478249",
+    "pmid": "19478249",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-14605156",
+    "pmid": "14605156",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-9125830",
+    "pmid": "9125830",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-19399160",
+    "pmid": "19399160",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-17556616",
+    "pmid": "17556616",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-20378137",
+    "pmid": "20378137",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-18853608",
+    "pmid": "18853608",
+    "review": "CD011431",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-22074250",
+    "pmid": "22074250",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-20834082",
+    "pmid": "20834082",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-20038084",
+    "pmid": "20038084",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD011431-22550113",
+    "pmid": "22550113",
+    "review": "CD011431",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-10760338",
+    "pmid": "10760338",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-11843736",
+    "pmid": "11843736",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-3522815",
+    "pmid": "3522815",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-15968895",
+    "pmid": "15968895",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-6222343",
+    "pmid": "6222343",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-7254454",
+    "pmid": "7254454",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-11111294",
+    "pmid": "11111294",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-19476580",
+    "pmid": "19476580",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-12208484",
+    "pmid": "12208484",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-15515511",
+    "pmid": "15515511",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-18652945",
+    "pmid": "18652945",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-11205935",
+    "pmid": "11205935",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-2068557",
+    "pmid": "2068557",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-16380865",
+    "pmid": "16380865",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-12368575",
+    "pmid": "12368575",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-16736421",
+    "pmid": "16736421",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-19756812",
+    "pmid": "19756812",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-19446989",
+    "pmid": "19446989",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-6868727",
+    "pmid": "6868727",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-11436082",
+    "pmid": "11436082",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-2714458",
+    "pmid": "2714458",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-21145678",
+    "pmid": "21145678",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-6689970",
+    "pmid": "6689970",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-15583733",
+    "pmid": "15583733",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-3042648",
+    "pmid": "3042648",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010680-19969474",
+    "pmid": "19969474",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-18362433",
+    "pmid": "18362433",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-19664571",
+    "pmid": "19664571",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-21167488",
+    "pmid": "21167488",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-16950430",
+    "pmid": "16950430",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-16123491",
+    "pmid": "16123491",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-8435971",
+    "pmid": "8435971",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-20497683",
+    "pmid": "20497683",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-18209769",
+    "pmid": "18209769",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-19022870",
+    "pmid": "19022870",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-16344373",
+    "pmid": "16344373",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-19759029",
+    "pmid": "19759029",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-17039537",
+    "pmid": "17039537",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-12560694",
+    "pmid": "12560694",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-18803641",
+    "pmid": "18803641",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-15738375",
+    "pmid": "15738375",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-19779984",
+    "pmid": "19779984",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-17288922",
+    "pmid": "17288922",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-21165366",
+    "pmid": "21165366",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-19366974",
+    "pmid": "19366974",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-20364731",
+    "pmid": "20364731",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-12568206",
+    "pmid": "12568206",
+    "review": "CD010680",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-12875777",
+    "pmid": "12875777",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-11848691",
+    "pmid": "11848691",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010680-15972897",
+    "pmid": "15972897",
+    "review": "CD010680",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-19833216",
+    "pmid": "19833216",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-2898366",
+    "pmid": "2898366",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11929574",
+    "pmid": "11929574",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-9477606",
+    "pmid": "9477606",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11972137",
+    "pmid": "11972137",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-15953498",
+    "pmid": "15953498",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-10847315",
+    "pmid": "10847315",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11459388",
+    "pmid": "11459388",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-9323344",
+    "pmid": "9323344",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-12722642",
+    "pmid": "12722642",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11472792",
+    "pmid": "11472792",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-8184993",
+    "pmid": "8184993",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-12614989",
+    "pmid": "12614989",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-9075301",
+    "pmid": "9075301",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11042437",
+    "pmid": "11042437",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-12946086",
+    "pmid": "12946086",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-9444685",
+    "pmid": "9444685",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-3389188",
+    "pmid": "3389188",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-15329305",
+    "pmid": "15329305",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-16252790",
+    "pmid": "16252790",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-16148320",
+    "pmid": "16148320",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-7539786",
+    "pmid": "7539786",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-11437749",
+    "pmid": "11437749",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-18633810",
+    "pmid": "18633810",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-10847307",
+    "pmid": "10847307",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-18023881",
+    "pmid": "18023881",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-15261706",
+    "pmid": "15261706",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-8473873",
+    "pmid": "8473873",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-8356175",
+    "pmid": "8356175",
+    "review": "CD010653",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD010653-7625188",
+    "pmid": "7625188",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-16840842",
+    "pmid": "16840842",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-760695",
+    "pmid": "760695",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-760921",
+    "pmid": "760921",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-17698323",
+    "pmid": "17698323",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-18609031",
+    "pmid": "18609031",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-6854293",
+    "pmid": "6854293",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-2346840",
+    "pmid": "2346840",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-9246249",
+    "pmid": "9246249",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-17278344",
+    "pmid": "17278344",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-3154521",
+    "pmid": "3154521",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-7247640",
+    "pmid": "7247640",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-3562746",
+    "pmid": "3562746",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-14638591",
+    "pmid": "14638591",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-3446304",
+    "pmid": "3446304",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-3942470",
+    "pmid": "3942470",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-2791534",
+    "pmid": "2791534",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-8043525",
+    "pmid": "8043525",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-6537544",
+    "pmid": "6537544",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-11772849",
+    "pmid": "11772849",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD010653-8818369",
+    "pmid": "8818369",
+    "review": "CD010653",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-19444711",
+    "pmid": "19444711",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-7415722",
+    "pmid": "7415722",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-19838867",
+    "pmid": "19838867",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-20149402",
+    "pmid": "20149402",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-11493820",
+    "pmid": "11493820",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-11333570",
+    "pmid": "11333570",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-20452180",
+    "pmid": "20452180",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-11693516",
+    "pmid": "11693516",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-9240890",
+    "pmid": "9240890",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-11773112",
+    "pmid": "11773112",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-20668535",
+    "pmid": "20668535",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-3276090",
+    "pmid": "3276090",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-19911369",
+    "pmid": "19911369",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-6364088",
+    "pmid": "6364088",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-3965933",
+    "pmid": "3965933",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-20655711",
+    "pmid": "20655711",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-8648218",
+    "pmid": "8648218",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-1497036",
+    "pmid": "1497036",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-10999875",
+    "pmid": "10999875",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-7134837",
+    "pmid": "7134837",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-10629381",
+    "pmid": "10629381",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-8625675",
+    "pmid": "8625675",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-12806283",
+    "pmid": "12806283",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-11926859",
+    "pmid": "11926859",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-10667476",
+    "pmid": "10667476",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-3887319",
+    "pmid": "3887319",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "natural"
+  },
+  {
+    "id": "CD009175-15840455",
+    "pmid": "15840455",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-7667050",
+    "pmid": "7667050",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-15356783",
+    "pmid": "15356783",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-17046211",
+    "pmid": "17046211",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-18219132",
+    "pmid": "18219132",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-19299299",
+    "pmid": "19299299",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-9802626",
+    "pmid": "9802626",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-2882091",
+    "pmid": "2882091",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-17517817",
+    "pmid": "17517817",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-17609060",
+    "pmid": "17609060",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-15931452",
+    "pmid": "15931452",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-19788746",
+    "pmid": "19788746",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-11334126",
+    "pmid": "11334126",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-17982719",
+    "pmid": "17982719",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-15060215",
+    "pmid": "15060215",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-10655676",
+    "pmid": "10655676",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-20209853",
+    "pmid": "20209853",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-18703327",
+    "pmid": "18703327",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-14982611",
+    "pmid": "14982611",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-21069252",
+    "pmid": "21069252",
+    "review": "CD009175",
+    "label": "include",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-2140330",
+    "pmid": "2140330",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-8061153",
+    "pmid": "8061153",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-1122767",
+    "pmid": "1122767",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "enriched"
+  },
+  {
+    "id": "CD009175-8497738",
+    "pmid": "8497738",
+    "review": "CD009175",
+    "label": "exclude",
+    "stratum": "enriched"
+  }
+]

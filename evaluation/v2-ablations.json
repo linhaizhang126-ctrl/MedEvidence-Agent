@@ -1,0 +1,150 @@
+[
+  {
+    "module": "evidence_bounds",
+    "enabled": true,
+    "n": 20,
+    "sum": 0,
+    "measure": "invalid citation accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "evidence_bounds",
+    "enabled": false,
+    "n": 20,
+    "sum": 20,
+    "measure": "invalid citation accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "strict_schema",
+    "enabled": true,
+    "n": 20,
+    "sum": 0,
+    "measure": "extra field accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "strict_schema",
+    "enabled": false,
+    "n": 20,
+    "sum": 20,
+    "measure": "extra field accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "correction",
+    "enabled": true,
+    "n": 20,
+    "sum": 20,
+    "measure": "fixed submission accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "correction",
+    "enabled": false,
+    "n": 20,
+    "sum": 0,
+    "measure": "fixed submission accepted",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "checkpoint",
+    "enabled": true,
+    "n": 20,
+    "sum": 20,
+    "measure": "executions of first item",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "checkpoint",
+    "enabled": false,
+    "n": 20,
+    "sum": 40,
+    "measure": "executions of first item",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "uncertain_routing",
+    "enabled": true,
+    "n": 20,
+    "sum": 20,
+    "measure": "abstention sent to reviewer",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "uncertain_routing",
+    "enabled": false,
+    "n": 20,
+    "sum": 0,
+    "measure": "abstention sent to reviewer",
+    "source": "controlled offline policy replay",
+    "paid_requests": 0
+  },
+  {
+    "module": "reason_example",
+    "source": "real paired development trials",
+    "pairs": [
+      [
+        "CD007427-15908528",
+        null,
+        "exclude"
+      ],
+      [
+        "CD008081-17876597",
+        "exclude",
+        "exclude"
+      ],
+      [
+        "CD008122-17519013",
+        "exclude",
+        "exclude"
+      ],
+      [
+        "CD008054-8018325",
+        "exclude",
+        "exclude"
+      ],
+      [
+        "CD008122-1720420",
+        null,
+        "exclude"
+      ],
+      [
+        "CD008054-14675684",
+        null,
+        null
+      ],
+      [
+        "CD007427-19843625",
+        null,
+        "exclude"
+      ],
+      [
+        "CD008587-21849431",
+        "exclude",
+        "exclude"
+      ],
+      [
+        "CD008587-18053467",
+        "exclude",
+        null
+      ],
+      [
+        "CD008054-10960635",
+        "include",
+        null
+      ]
+    ],
+    "agreement": 4,
+    "n": 10
+  }
+]

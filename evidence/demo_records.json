@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DEMO-01",
+    "title": "成年高血压人群的有氧训练试验",
+    "url": "",
+    "types": ["Randomized Controlled Trial"],
+    "passages": [
+      {"label": "研究方法", "text": "Adults with hypertension were randomized to aerobic walking or usual care for eight weeks."},
+      {"label": "观察结局", "text": "The study recorded changes in systolic blood pressure at the end of follow-up."}
+    ]
+  },
+  {
+    "id": "DEMO-02",
+    "title": "多种运动干预的合并分析",
+    "url": "",
+    "types": ["Meta-Analysis"],
+    "passages": [
+      {"label": "研究方法", "text": "This meta-analysis pooled previously published aerobic and resistance exercise trials."}
+    ]
+  },
+  {
+    "id": "DEMO-03",
+    "title": "基层门诊运动项目简报",
+    "url": "",
+    "types": ["Journal Article"],
+    "passages": [
+      {"label": "摘要", "text": "The report describes an exercise program for clinic attendees. Allocation method and blood pressure outcomes are not stated in the abstract."}
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{% extends "v3_base.html" %}{% block content %}<h1>医学文献筛选评测</h1><p><a href="/evaluation/v2">V2 历史结果</a> · <a href="/evaluation/v3/trials">查看逐篇 Trace</a> · <a href="/evaluation/v3/trials?review=1">查看转复核记录</a></p>
+{% if release.a and release.b %}
+<div class="two">
+<section class="panel"><strong>{{release.papers}} 篇独立文献</strong><p>{{release.trials}} 次正式筛选</p></section>
+<section class="panel"><strong>召回率 +{{'%.1f'|format((release.b.recall-release.a.recall)*100)}} 个百分点</strong><p>B 对比 A · F1 {{'%.1f'|format(release.a.f1*100)}}% → {{'%.1f'|format(release.b.f1*100)}}%</p></section>
+<section class="panel"><strong>{{release.history}} 条历史 JSON 失败</strong><p>离线回放 {{release.repaired}} 条通过校验 · {{release.rejected}} 条因证据缺失被拦截</p></section>
+<section class="panel"><strong>{{release.b.pending}} / {{release.papers}} 篇进入后续处理</strong><p>B · 建议纳入 {{release.b.counts.include}} 篇 · 特殊人工复核 {{release.b.review_n}} 篇 · 合计 {{'%.1f'|format(100*release.b.pending/release.papers)}}%</p></section>
+</div>{% endif %}
+{% macro pct(value) %}{{'%.1f%%'|format(value*100) if value is not none else '—'}}{% endmacro %}
+{% if release.panels %}
+<section class="panel"><h2>按抽样方式查看评测</h2>
+<p>后续处理合并建议纳入与已转人工记录，同一条只计一次。特殊人工复核队列只包含待定与执行失败后的转介。</p>
+{% for key,panel in release.panels.items() %}
+<details {% if key=='all' %}open{% endif %}><summary>{{panel.title}} · {{panel.papers}} 篇 · 参考纳入 {{panel.positive}} 篇</summary>
+<div style="overflow-x:auto"><table><thead><tr><th>方案</th><th>准确率</th><th>召回率</th><th>F1</th><th>保留相关文献</th><th>错误排除</th><th>转人工</th><th>总后续处理</th></tr></thead><tbody>
+{% for mode,g in panel.groups.items() %}<tr><th>{{'D' if mode==release.d else mode}}</th><td>{{pct(g.accuracy)}}</td><td>{{pct(g.recall)}}</td><td>{{pct(g.f1)}}</td><td>{{g.retained_positive}} / {{panel.positive}}</td><td>{{g.false_excluded}}</td><td>{{g.review_n}} · {{pct(g.review)}}</td><td>{{g.pending}} · {{pct(g.pending/g.n)}}</td></tr>{% endfor %}
+</tbody></table></div>
+</details>{% endfor %}
+<details><summary>限流、连接失败及置信区间</summary>
+<ul>{% for mode,g in release.panels.all.groups.items() %}<li>{{'D' if mode==release.d else mode}} · HTTP 429 {{g.errors.get('OpenAIRateLimitError',0)}} 次 · 连接错误 {{g.errors.get('OpenAIConnectionError',0)}} 次</li>{% endfor %}</ul>
+<p>召回率相对 B 的配对差异采用按综述聚类的 95% Bootstrap 区间。</p>
+<ul>{% for p in release.paired if p.cluster_ci %}<li>{{'D' if p.mode==release.d else p.mode}} 对 B · {{'%+.1f'|format(p.recall_delta*100)}} 个百分点（{{'%+.1f'|format(p.cluster_ci[0]*100)}} 至 {{'%+.1f'|format(p.cluster_ci[1]*100)}}）</li>{% endfor %}</ul>
+<p>自然抽样参考纳入少，估计受少量个案影响。富集抽样提高了参考纳入比例。该组结果来自特定综述主题和模型版本，引用位置与支持性需分别核查。</p>
+</details></section>{% endif %}
+{% if result %}<section class="panel"><h2>独立测试集</h2><p>按综述主题划分，全部尝试均计入分母。召回率反映相关文献被直接纳入的比例，转人工比例取自已保存的特殊复核队列。</p>
+<table><tr><th>方案</th><th>篇数</th><th>召回率</th><th>转人工</th><th>相关文献保留率</th><th>F1</th></tr>{% for g in result.groups if g.phase=='test' %}<tr><td>{{"D · 全量二次复核" if g.mode==result.D else g.mode}}</td><td>{{g.n}}</td>{% for key in ['recall','review','retained','f1'] %}<td>{% if g[key] is not none %}{{'%.1f'|format(g[key]*100)}}% <meter min="0" max="1" value="{{g[key]}}"></meter>{% endif %}</td>{% endfor %}</tr>{% endfor %}</table>
+<h3>召回率与特殊人工复核队列</h3>
+<div class="recall-plot" role="img" aria-label="横轴为转人工比例，纵轴为召回率。各点与上表数值一致。">
+    {% for g in result.groups if g.phase=='test' and g.recall is not none and g.review is not none %}
+    <span class="recall-point" style="left:{{g.review*100}}%;bottom:{{g.recall*100}}%" title="{{g.mode}} · 召回率 {{'%.1f'|format(g.recall*100)}}% · 转人工 {{'%.1f'|format(g.review*100)}}%">{{'D' if g.mode==result.D else g.mode}}</span>
+    {% endfor %}
+</div><p class="muted">横轴 0–100% 转人工 · 纵轴 0–100% 召回率</p></section>
+<p><a href="/evaluation/v3/download/predictions.json">下载逐篇预测</a> · <a href="/evaluation/v3/download/results.json">下载统计结果</a> · <a href="/evaluation/v3/download/split.json">下载样本划分</a></p><details><summary>成本、时延与混淆矩阵</summary>{% for g in result.groups if g.phase=='test' %}<h3>{{g.mode}}</h3><p>单篇 ¥{{'%.5f'|format(g.per_document)}} · P95 {{'%.2f'|format(g.p95_seconds)}} 秒 · 成功解析工具参数 {{g.valid_json}} / {{g.submissions}} · 引用定位 {{g.located}} / {{g.references}}</p><table><thead><tr><th>参考判断</th><th>建议纳入</th><th>建议排除</th><th>待定</th><th>失败</th></tr></thead><tbody>{% for label, counts in g.matrix.items() %}<tr><th>{{'纳入' if label=='include' else '排除'}}</th>{% for col in ['include','exclude','uncertain','failed'] %}<td>{{counts.get(col,0)}}</td>{% endfor %}</tr>{% endfor %}</tbody></table>{% endfor %}</details>{% else %}<p>评测结果待生成。</p>{% endif %}
+<details><summary>开发集工具参数对照与执行消融</summary><pre>{{factors|tojson(indent=2)}}</pre><ul>{% for group in ablations|groupby("module") %}<li>{{group.grouper}} · {{group.list|length}} 条运行记录</li>{% endfor %}</ul></details>
+<section class="panel"><h2>证据支持性盲审</h2><p>人工确认支持 {% if semantics.rated %}{{semantics.supported}} / {{semantics.rated}} 段{% else %}待审核（已审核 0 段）{% endif %}</p><p>已完成 {{completed|length}} / {{blind|length}} 个证据盲审。先独立标注，再核实模型引用的每段原文，提交后会保存进度。</p>{% if local_data %}{% for c in blind %}<a href="{{url_for('v3_blind',case=loop.index)}}">案例 {{loop.index}} · PMID {{c.pmid}}</a> · {{ "已完成" if c.run in completed else "待完成" }}<br>{% endfor %}{% else %}<p>请在保留私有任务数据的原项目中打开案例。</p>{% endif %}<a href="/evaluation/v2">原 20 篇医学特色盲审</a></section>{% endblock %}

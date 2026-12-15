@@ -1,0 +1,1441 @@
+{
+  "model": "qwen-plus-2025-12-01",
+  "attempted_documents": 400,
+  "attempts": 1870,
+  "completed_outputs": 1583,
+  "groups": [
+    {
+      "phase": "ablate_no_example",
+      "mode": "C",
+      "n": 10,
+      "confusion": {
+        "include": {
+          "include": 1,
+          "exclude": 0,
+          "uncertain": 0,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 5,
+          "uncertain": 0,
+          "failed": 4
+        }
+      },
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "coverage": 0.6,
+      "covered_accuracy": 1.0,
+      "covered_precision": 1.0,
+      "covered_recall": 1.0,
+      "covered_f1": 1.0,
+      "abstention": 0.0,
+      "explicit_false_exclusions": 0,
+      "mean_seconds": 4.086875490003149,
+      "p95_seconds": 5.006981100013945,
+      "recall_cluster_ci": [
+        1.0,
+        1.0
+      ],
+      "natural_draw": {
+        "n": 4,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 2,
+            "uncertain": 0,
+            "failed": 2
+          }
+        },
+        "accuracy": 0.5,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 0.5,
+        "covered_accuracy": 1.0,
+        "covered_precision": null,
+        "covered_recall": null,
+        "covered_f1": null,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 4.05173929999728,
+        "p95_seconds": 4.5837123000237625
+      },
+      "located": 8,
+      "references": 8,
+      "requests": 26,
+      "input": 51043,
+      "output": 895,
+      "known_estimate": 0.0426244,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.00426244
+    },
+    {
+      "phase": "dev1",
+      "mode": "A",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 3,
+          "exclude": 11,
+          "uncertain": 1,
+          "failed": 15
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 61,
+          "uncertain": 0,
+          "failed": 9
+        }
+      },
+      "accuracy": 0.64,
+      "precision": 1.0,
+      "recall": 0.1,
+      "f1": 0.18181818181818182,
+      "coverage": 0.75,
+      "covered_accuracy": 0.8533333333333334,
+      "covered_precision": 1.0,
+      "covered_recall": 0.21428571428571427,
+      "covered_f1": 0.35294117647058826,
+      "abstention": 0.01,
+      "explicit_false_exclusions": 11,
+      "mean_seconds": 5.3351835859999115,
+      "p95_seconds": 7.455760500000906,
+      "recall_cluster_ci": [
+        0.0,
+        0.2
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 1
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 38,
+            "uncertain": 0,
+            "failed": 7
+          }
+        },
+        "accuracy": 0.8260869565217391,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.8260869565217391,
+        "covered_accuracy": 1.0,
+        "covered_precision": null,
+        "covered_recall": null,
+        "covered_f1": null,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 5.4661171108695585,
+        "p95_seconds": 7.455760500000906
+      },
+      "located": 145,
+      "references": 145,
+      "requests": 100,
+      "input": 199140,
+      "output": 8172,
+      "known_estimate": 0.175656,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.0017565600000000001
+    },
+    {
+      "phase": "dev1",
+      "mode": "B",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 17,
+          "exclude": 9,
+          "uncertain": 2,
+          "failed": 2
+        },
+        "exclude": {
+          "include": 8,
+          "exclude": 60,
+          "uncertain": 2,
+          "failed": 0
+        }
+      },
+      "accuracy": 0.77,
+      "precision": 0.68,
+      "recall": 0.5666666666666667,
+      "f1": 0.6181818181818182,
+      "coverage": 0.94,
+      "covered_accuracy": 0.8191489361702128,
+      "covered_precision": 0.68,
+      "covered_recall": 0.6538461538461539,
+      "covered_f1": 0.6666666666666666,
+      "abstention": 0.04,
+      "explicit_false_exclusions": 9,
+      "mean_seconds": 6.47813668700037,
+      "p95_seconds": 10.353509000007762,
+      "recall_cluster_ci": [
+        0.43333333333333335,
+        0.6666666666666666
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 6,
+            "exclude": 38,
+            "uncertain": 1,
+            "failed": 0
+          }
+        },
+        "accuracy": 0.8478260869565217,
+        "precision": 0.14285714285714285,
+        "recall": 1.0,
+        "f1": 0.25,
+        "coverage": 0.9782608695652174,
+        "covered_accuracy": 0.8666666666666667,
+        "covered_precision": 0.14285714285714285,
+        "covered_recall": 1.0,
+        "covered_f1": 0.25,
+        "abstention": 0.021739130434782608,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 6.382943880436158,
+        "p95_seconds": 10.287491499999305
+      },
+      "located": 222,
+      "references": 222,
+      "requests": 200,
+      "input": 359660,
+      "output": 7807,
+      "known_estimate": 0.303342,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.00303342
+    },
+    {
+      "phase": "dev1",
+      "mode": "C",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 7,
+          "exclude": 5,
+          "uncertain": 1,
+          "failed": 17
+        },
+        "exclude": {
+          "include": 1,
+          "exclude": 39,
+          "uncertain": 2,
+          "failed": 28
+        }
+      },
+      "accuracy": 0.46,
+      "precision": 0.875,
+      "recall": 0.23333333333333334,
+      "f1": 0.3684210526315789,
+      "coverage": 0.52,
+      "covered_accuracy": 0.8846153846153846,
+      "covered_precision": 0.875,
+      "covered_recall": 0.5833333333333334,
+      "covered_f1": 0.7,
+      "abstention": 0.03,
+      "explicit_false_exclusions": 5,
+      "mean_seconds": 7.50557685399981,
+      "p95_seconds": 10.393020799994702,
+      "recall_cluster_ci": [
+        0.16666666666666666,
+        0.3
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 1
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 24,
+            "uncertain": 1,
+            "failed": 20
+          }
+        },
+        "accuracy": 0.5217391304347826,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.5217391304347826,
+        "covered_accuracy": 1.0,
+        "covered_precision": null,
+        "covered_recall": null,
+        "covered_f1": null,
+        "abstention": 0.021739130434782608,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 7.351361723912819,
+        "p95_seconds": 9.361338800008525
+      },
+      "located": 69,
+      "references": 69,
+      "requests": 257,
+      "input": 534150,
+      "output": 10831,
+      "known_estimate": 0.448982,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.00448982
+    },
+    {
+      "phase": "dev2",
+      "mode": "A",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 13,
+          "exclude": 16,
+          "uncertain": 1,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 2,
+          "exclude": 68,
+          "uncertain": 0,
+          "failed": 0
+        }
+      },
+      "accuracy": 0.81,
+      "precision": 0.8666666666666667,
+      "recall": 0.43333333333333335,
+      "f1": 0.5777777777777777,
+      "coverage": 0.99,
+      "covered_accuracy": 0.8181818181818182,
+      "covered_precision": 0.8666666666666667,
+      "covered_recall": 0.4482758620689655,
+      "covered_f1": 0.5909090909090909,
+      "abstention": 0.01,
+      "explicit_false_exclusions": 16,
+      "mean_seconds": 2.749939287000743,
+      "p95_seconds": 4.4150268999947,
+      "recall_cluster_ci": [
+        0.3,
+        0.5
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 44,
+            "uncertain": 0,
+            "failed": 0
+          }
+        },
+        "accuracy": 0.9782608695652174,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "coverage": 1.0,
+        "covered_accuracy": 0.9782608695652174,
+        "covered_precision": 0.5,
+        "covered_recall": 1.0,
+        "covered_f1": 0.6666666666666666,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 2.5880805304363803,
+        "p95_seconds": 3.6057587999966927
+      },
+      "located": 169,
+      "references": 169,
+      "requests": 100,
+      "input": 203340,
+      "output": 5515,
+      "known_estimate": 0.173702,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.00173702
+    },
+    {
+      "phase": "dev2",
+      "mode": "B",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 21,
+          "exclude": 8,
+          "uncertain": 1,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 8,
+          "exclude": 58,
+          "uncertain": 1,
+          "failed": 3
+        }
+      },
+      "accuracy": 0.79,
+      "precision": 0.7241379310344828,
+      "recall": 0.7,
+      "f1": 0.711864406779661,
+      "coverage": 0.95,
+      "covered_accuracy": 0.8315789473684211,
+      "covered_precision": 0.7241379310344828,
+      "covered_recall": 0.7241379310344828,
+      "covered_f1": 0.7241379310344828,
+      "abstention": 0.02,
+      "explicit_false_exclusions": 8,
+      "mean_seconds": 4.021851765999308,
+      "p95_seconds": 6.069642899994506,
+      "recall_cluster_ci": [
+        0.5,
+        0.8666666666666667
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 6,
+            "exclude": 36,
+            "uncertain": 1,
+            "failed": 2
+          }
+        },
+        "accuracy": 0.8043478260869565,
+        "precision": 0.14285714285714285,
+        "recall": 1.0,
+        "f1": 0.25,
+        "coverage": 0.9347826086956522,
+        "covered_accuracy": 0.8604651162790697,
+        "covered_precision": 0.14285714285714285,
+        "covered_recall": 1.0,
+        "covered_f1": 0.25,
+        "abstention": 0.021739130434782608,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 4.091009847824867,
+        "p95_seconds": 6.311551899998449
+      },
+      "located": 220,
+      "references": 220,
+      "requests": 200,
+      "input": 360237,
+      "output": 6159,
+      "known_estimate": 0.3005076,
+      "unknown_requests": 3,
+      "known_cost_per_attempt": 0.0030050759999999998
+    },
+    {
+      "phase": "dev2",
+      "mode": "C",
+      "n": 100,
+      "confusion": {
+        "include": {
+          "include": 12,
+          "exclude": 6,
+          "uncertain": 1,
+          "failed": 11
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 42,
+          "uncertain": 1,
+          "failed": 27
+        }
+      },
+      "accuracy": 0.54,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714285714285714,
+      "coverage": 0.6,
+      "covered_accuracy": 0.9,
+      "covered_precision": 1.0,
+      "covered_recall": 0.6666666666666666,
+      "covered_f1": 0.8,
+      "abstention": 0.02,
+      "explicit_false_exclusions": 6,
+      "mean_seconds": 5.820524207999697,
+      "p95_seconds": 8.220983799998066,
+      "recall_cluster_ci": [
+        0.26666666666666666,
+        0.5333333333333333
+      ],
+      "natural_draw": {
+        "n": 46,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 29,
+            "uncertain": 0,
+            "failed": 16
+          }
+        },
+        "accuracy": 0.6521739130434783,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 0.6521739130434783,
+        "covered_accuracy": 1.0,
+        "covered_precision": 1.0,
+        "covered_recall": 1.0,
+        "covered_f1": 1.0,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 5.327410415217341,
+        "p95_seconds": 7.40271739999298
+      },
+      "located": 82,
+      "references": 82,
+      "requests": 258,
+      "input": 543022,
+      "output": 8528,
+      "known_estimate": 0.4514736,
+      "unknown_requests": 4,
+      "known_cost_per_attempt": 0.004514736
+    },
+    {
+      "phase": "pilot",
+      "mode": "A",
+      "n": 20,
+      "confusion": {
+        "include": {
+          "include": 0,
+          "exclude": 1,
+          "uncertain": 0,
+          "failed": 6
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 7,
+          "uncertain": 0,
+          "failed": 6
+        }
+      },
+      "accuracy": 0.35,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "coverage": 0.4,
+      "covered_accuracy": 0.875,
+      "covered_precision": null,
+      "covered_recall": 0.0,
+      "covered_f1": 0.0,
+      "abstention": 0.0,
+      "explicit_false_exclusions": 1,
+      "mean_seconds": 8.408455399999365,
+      "p95_seconds": 26.200259800010826,
+      "recall_cluster_ci": [
+        0.0,
+        0.0
+      ],
+      "natural_draw": {
+        "n": 7,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 1
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 4,
+            "uncertain": 0,
+            "failed": 2
+          }
+        },
+        "accuracy": 0.5714285714285714,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.5714285714285714,
+        "covered_accuracy": 1.0,
+        "covered_precision": null,
+        "covered_recall": null,
+        "covered_f1": null,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 7.09048291428605,
+        "p95_seconds": 21.136011399998097
+      },
+      "located": 14,
+      "references": 14,
+      "requests": 20,
+      "input": 29439,
+      "output": 1493,
+      "known_estimate": 0.0265372,
+      "unknown_requests": 3,
+      "known_cost_per_attempt": 0.00132686
+    },
+    {
+      "phase": "pilot",
+      "mode": "B",
+      "n": 20,
+      "confusion": {
+        "include": {
+          "include": 6,
+          "exclude": 1,
+          "uncertain": 0,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 1,
+          "exclude": 10,
+          "uncertain": 0,
+          "failed": 2
+        }
+      },
+      "accuracy": 0.8,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1": 0.8571428571428571,
+      "coverage": 0.9,
+      "covered_accuracy": 0.8888888888888888,
+      "covered_precision": 0.8571428571428571,
+      "covered_recall": 0.8571428571428571,
+      "covered_f1": 0.8571428571428571,
+      "abstention": 0.0,
+      "explicit_false_exclusions": 1,
+      "mean_seconds": 7.751858495000488,
+      "p95_seconds": 21.90023040000233,
+      "recall_cluster_ci": [
+        0.5,
+        1.0
+      ],
+      "natural_draw": {
+        "n": 7,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 4,
+            "uncertain": 0,
+            "failed": 1
+          }
+        },
+        "accuracy": 0.7142857142857143,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "coverage": 0.8571428571428571,
+        "covered_accuracy": 0.8333333333333334,
+        "covered_precision": 0.5,
+        "covered_recall": 1.0,
+        "covered_f1": 0.6666666666666666,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 8.473350471428214,
+        "p95_seconds": 21.90023040000233
+      },
+      "located": 39,
+      "references": 39,
+      "requests": 38,
+      "input": 55708,
+      "output": 1336,
+      "known_estimate": 0.0472384,
+      "unknown_requests": 2,
+      "known_cost_per_attempt": 0.00236192
+    },
+    {
+      "phase": "pilot",
+      "mode": "C",
+      "n": 20,
+      "confusion": {
+        "include": {
+          "include": 4,
+          "exclude": 1,
+          "uncertain": 0,
+          "failed": 2
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 9,
+          "uncertain": 0,
+          "failed": 4
+        }
+      },
+      "accuracy": 0.65,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273,
+      "coverage": 0.7,
+      "covered_accuracy": 0.9285714285714286,
+      "covered_precision": 1.0,
+      "covered_recall": 0.8,
+      "covered_f1": 0.8888888888888888,
+      "abstention": 0.0,
+      "explicit_false_exclusions": 1,
+      "mean_seconds": 9.231074899998202,
+      "p95_seconds": 21.089398800002527,
+      "recall_cluster_ci": [
+        0.0,
+        1.0
+      ],
+      "natural_draw": {
+        "n": 7,
+        "confusion": {
+          "include": {
+            "include": 1,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 3,
+            "uncertain": 0,
+            "failed": 3
+          }
+        },
+        "accuracy": 0.5714285714285714,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "coverage": 0.5714285714285714,
+        "covered_accuracy": 1.0,
+        "covered_precision": 1.0,
+        "covered_recall": 1.0,
+        "covered_f1": 1.0,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 9.458016514283372,
+        "p95_seconds": 21.089398800002527
+      },
+      "located": 18,
+      "references": 18,
+      "requests": 52,
+      "input": 92798,
+      "output": 1857,
+      "known_estimate": 0.0779524,
+      "unknown_requests": 2,
+      "known_cost_per_attempt": 0.00389762
+    },
+    {
+      "phase": "repeat1",
+      "mode": "A",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 6,
+          "exclude": 7,
+          "uncertain": 2,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 2,
+          "exclude": 32,
+          "uncertain": 1,
+          "failed": 0
+        }
+      },
+      "accuracy": 0.76,
+      "precision": 0.75,
+      "recall": 0.4,
+      "f1": 0.5217391304347826,
+      "coverage": 0.94,
+      "covered_accuracy": 0.8085106382978723,
+      "covered_precision": 0.75,
+      "covered_recall": 0.46153846153846156,
+      "covered_f1": 0.5714285714285714,
+      "abstention": 0.06,
+      "explicit_false_exclusions": 7,
+      "mean_seconds": 2.680656068001117,
+      "p95_seconds": 5.145417699997779,
+      "recall_cluster_ci": [
+        0.2727272727272727,
+        0.6666666666666666
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 21,
+            "uncertain": 1,
+            "failed": 0
+          }
+        },
+        "accuracy": 0.9130434782608695,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "coverage": 0.9565217391304348,
+        "covered_accuracy": 0.9545454545454546,
+        "covered_precision": 0.0,
+        "covered_recall": null,
+        "covered_f1": 0.0,
+        "abstention": 0.043478260869565216,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 2.470318356519388,
+        "p95_seconds": 3.8364709000015864
+      },
+      "located": 77,
+      "references": 77,
+      "requests": 50,
+      "input": 70349,
+      "output": 2683,
+      "known_estimate": 0.0616452,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.001232904
+    },
+    {
+      "phase": "repeat1",
+      "mode": "B",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 9,
+          "exclude": 5,
+          "uncertain": 1,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 3,
+          "exclude": 30,
+          "uncertain": 2,
+          "failed": 0
+        }
+      },
+      "accuracy": 0.78,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666666,
+      "coverage": 0.94,
+      "covered_accuracy": 0.8297872340425532,
+      "covered_precision": 0.75,
+      "covered_recall": 0.6428571428571429,
+      "covered_f1": 0.6923076923076923,
+      "abstention": 0.06,
+      "explicit_false_exclusions": 5,
+      "mean_seconds": 3.8399603520010714,
+      "p95_seconds": 5.726851000013994,
+      "recall_cluster_ci": [
+        0.47368421052631576,
+        0.8888888888888888
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 2,
+            "exclude": 19,
+            "uncertain": 2,
+            "failed": 0
+          }
+        },
+        "accuracy": 0.8260869565217391,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "coverage": 0.9130434782608695,
+        "covered_accuracy": 0.9047619047619048,
+        "covered_precision": 0.0,
+        "covered_recall": null,
+        "covered_f1": 0.0,
+        "abstention": 0.08695652173913043,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 3.587853200000372,
+        "p95_seconds": 5.294490300002508
+      },
+      "located": 94,
+      "references": 94,
+      "requests": 100,
+      "input": 121451,
+      "output": 3067,
+      "known_estimate": 0.1032948,
+      "unknown_requests": 0,
+      "known_cost_per_attempt": 0.0020658960000000002
+    },
+    {
+      "phase": "repeat1",
+      "mode": "C",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 5,
+          "exclude": 3,
+          "uncertain": 0,
+          "failed": 7
+        },
+        "exclude": {
+          "include": 0,
+          "exclude": 21,
+          "uncertain": 1,
+          "failed": 13
+        }
+      },
+      "accuracy": 0.52,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "coverage": 0.58,
+      "covered_accuracy": 0.896551724137931,
+      "covered_precision": 1.0,
+      "covered_recall": 0.625,
+      "covered_f1": 0.7692307692307693,
+      "abstention": 0.02,
+      "explicit_false_exclusions": 3,
+      "mean_seconds": 5.431461773999908,
+      "p95_seconds": 7.876058199995896,
+      "recall_cluster_ci": [
+        0.21052631578947367,
+        0.5454545454545454
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 0,
+            "exclude": 12,
+            "uncertain": 1,
+            "failed": 10
+          }
+        },
+        "accuracy": 0.5217391304347826,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "coverage": 0.5217391304347826,
+        "covered_accuracy": 1.0,
+        "covered_precision": null,
+        "covered_recall": null,
+        "covered_f1": null,
+        "abstention": 0.043478260869565216,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 5.443283086955805,
+        "p95_seconds": 7.876058199995896
+      },
+      "located": 35,
+      "references": 35,
+      "requests": 132,
+      "input": 194889,
+      "output": 4348,
+      "known_estimate": 0.1646072,
+      "unknown_requests": 2,
+      "known_cost_per_attempt": 0.0032921440000000003
+    },
+    {
+      "phase": "repeat2",
+      "mode": "A",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 6,
+          "exclude": 6,
+          "uncertain": 2,
+          "failed": 1
+        },
+        "exclude": {
+          "include": 2,
+          "exclude": 27,
+          "uncertain": 0,
+          "failed": 6
+        }
+      },
+      "accuracy": 0.66,
+      "precision": 0.75,
+      "recall": 0.4,
+      "f1": 0.5217391304347826,
+      "coverage": 0.82,
+      "covered_accuracy": 0.8048780487804879,
+      "covered_precision": 0.75,
+      "covered_recall": 0.5,
+      "covered_f1": 0.6,
+      "abstention": 0.04,
+      "explicit_false_exclusions": 6,
+      "mean_seconds": 5.120797809999495,
+      "p95_seconds": 23.420413899992127,
+      "recall_cluster_ci": [
+        0.2727272727272727,
+        0.6666666666666666
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 20,
+            "uncertain": 0,
+            "failed": 2
+          }
+        },
+        "accuracy": 0.8695652173913043,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "coverage": 0.9130434782608695,
+        "covered_accuracy": 0.9523809523809523,
+        "covered_precision": 0.0,
+        "covered_recall": null,
+        "covered_f1": 0.0,
+        "abstention": 0.0,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 2.9093849391312054,
+        "p95_seconds": 8.022445900001912
+      },
+      "located": 63,
+      "references": 63,
+      "requests": 50,
+      "input": 60669,
+      "output": 2337,
+      "known_estimate": 0.0532092,
+      "unknown_requests": 7,
+      "known_cost_per_attempt": 0.001064184
+    },
+    {
+      "phase": "repeat2",
+      "mode": "B",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 9,
+          "exclude": 5,
+          "uncertain": 1,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 3,
+          "exclude": 24,
+          "uncertain": 2,
+          "failed": 6
+        }
+      },
+      "accuracy": 0.66,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666666,
+      "coverage": 0.82,
+      "covered_accuracy": 0.8048780487804879,
+      "covered_precision": 0.75,
+      "covered_recall": 0.6428571428571429,
+      "covered_f1": 0.6923076923076923,
+      "abstention": 0.06,
+      "explicit_false_exclusions": 5,
+      "mean_seconds": 5.626504980000318,
+      "p95_seconds": 22.55651989999751,
+      "recall_cluster_ci": [
+        0.4666666666666667,
+        0.8888888888888888
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 2,
+            "exclude": 16,
+            "uncertain": 2,
+            "failed": 3
+          }
+        },
+        "accuracy": 0.6956521739130435,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "coverage": 0.782608695652174,
+        "covered_accuracy": 0.8888888888888888,
+        "covered_precision": 0.0,
+        "covered_recall": null,
+        "covered_f1": 0.0,
+        "abstention": 0.08695652173913043,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 3.9884870347830104,
+        "p95_seconds": 6.406959400002961
+      },
+      "located": 80,
+      "references": 80,
+      "requests": 96,
+      "input": 108370,
+      "output": 2715,
+      "known_estimate": 0.092126,
+      "unknown_requests": 6,
+      "known_cost_per_attempt": 0.00184252
+    },
+    {
+      "phase": "repeat2",
+      "mode": "C",
+      "n": 50,
+      "confusion": {
+        "include": {
+          "include": 7,
+          "exclude": 3,
+          "uncertain": 0,
+          "failed": 5
+        },
+        "exclude": {
+          "include": 2,
+          "exclude": 17,
+          "uncertain": 2,
+          "failed": 14
+        }
+      },
+      "accuracy": 0.48,
+      "precision": 0.7777777777777778,
+      "recall": 0.4666666666666667,
+      "f1": 0.5833333333333334,
+      "coverage": 0.58,
+      "covered_accuracy": 0.8275862068965517,
+      "covered_precision": 0.7777777777777778,
+      "covered_recall": 0.7,
+      "covered_f1": 0.7368421052631579,
+      "abstention": 0.04,
+      "explicit_false_exclusions": 3,
+      "mean_seconds": 7.777662789999741,
+      "p95_seconds": 29.598377600006643,
+      "recall_cluster_ci": [
+        0.19047619047619047,
+        0.8888888888888888
+      ],
+      "natural_draw": {
+        "n": 23,
+        "confusion": {
+          "include": {
+            "include": 0,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 1,
+            "exclude": 10,
+            "uncertain": 1,
+            "failed": 11
+          }
+        },
+        "accuracy": 0.43478260869565216,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "coverage": 0.4782608695652174,
+        "covered_accuracy": 0.9090909090909091,
+        "covered_precision": 0.0,
+        "covered_recall": null,
+        "covered_f1": 0.0,
+        "abstention": 0.043478260869565216,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 6.015364630435057,
+        "p95_seconds": 8.154229699997813
+      },
+      "located": 40,
+      "references": 40,
+      "requests": 123,
+      "input": 171918,
+      "output": 3552,
+      "known_estimate": 0.1446384,
+      "unknown_requests": 10,
+      "known_cost_per_attempt": 0.002892768
+    },
+    {
+      "phase": "test",
+      "mode": "A",
+      "n": 300,
+      "confusion": {
+        "include": {
+          "include": 47,
+          "exclude": 30,
+          "uncertain": 14,
+          "failed": 1
+        },
+        "exclude": {
+          "include": 5,
+          "exclude": 198,
+          "uncertain": 3,
+          "failed": 2
+        }
+      },
+      "accuracy": 0.8166666666666667,
+      "precision": 0.9038461538461539,
+      "recall": 0.5108695652173914,
+      "f1": 0.6527777777777778,
+      "coverage": 0.9333333333333333,
+      "covered_accuracy": 0.875,
+      "covered_precision": 0.9038461538461539,
+      "covered_recall": 0.6103896103896104,
+      "covered_f1": 0.7286821705426356,
+      "abstention": 0.056666666666666664,
+      "explicit_false_exclusions": 30,
+      "mean_seconds": 2.446790070999753,
+      "p95_seconds": 3.40984120000212,
+      "recall_cluster_ci": [
+        0.39215686274509803,
+        0.6753246753246753
+      ],
+      "natural_draw": {
+        "n": 140,
+        "confusion": {
+          "include": {
+            "include": 6,
+            "exclude": 2,
+            "uncertain": 1,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 4,
+            "exclude": 123,
+            "uncertain": 2,
+            "failed": 2
+          }
+        },
+        "accuracy": 0.9214285714285714,
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1": 0.631578947368421,
+        "coverage": 0.9642857142857143,
+        "covered_accuracy": 0.9555555555555556,
+        "covered_precision": 0.6,
+        "covered_recall": 0.75,
+        "covered_f1": 0.6666666666666666,
+        "abstention": 0.02142857142857143,
+        "explicit_false_exclusions": 2,
+        "mean_seconds": 2.402691259286075,
+        "p95_seconds": 3.326595599995926
+      },
+      "located": 501,
+      "references": 501,
+      "requests": 300,
+      "input": 425054,
+      "output": 16169,
+      "known_estimate": 0.3723812,
+      "unknown_requests": 2,
+      "known_cost_per_attempt": 0.0012412706666666668
+    },
+    {
+      "phase": "test",
+      "mode": "B",
+      "n": 300,
+      "confusion": {
+        "include": {
+          "include": 64,
+          "exclude": 21,
+          "uncertain": 7,
+          "failed": 0
+        },
+        "exclude": {
+          "include": 18,
+          "exclude": 173,
+          "uncertain": 14,
+          "failed": 3
+        }
+      },
+      "accuracy": 0.79,
+      "precision": 0.7804878048780488,
+      "recall": 0.6956521739130435,
+      "f1": 0.735632183908046,
+      "coverage": 0.92,
+      "covered_accuracy": 0.8586956521739131,
+      "covered_precision": 0.7804878048780488,
+      "covered_recall": 0.7529411764705882,
+      "covered_f1": 0.7664670658682635,
+      "abstention": 0.07,
+      "explicit_false_exclusions": 21,
+      "mean_seconds": 3.5360637343337293,
+      "p95_seconds": 4.716378199998871,
+      "recall_cluster_ci": [
+        0.5959595959595959,
+        0.8026315789473685
+      ],
+      "natural_draw": {
+        "n": 140,
+        "confusion": {
+          "include": {
+            "include": 9,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 0
+          },
+          "exclude": {
+            "include": 11,
+            "exclude": 110,
+            "uncertain": 7,
+            "failed": 3
+          }
+        },
+        "accuracy": 0.85,
+        "precision": 0.45,
+        "recall": 1.0,
+        "f1": 0.6206896551724138,
+        "coverage": 0.9285714285714286,
+        "covered_accuracy": 0.9153846153846154,
+        "covered_precision": 0.45,
+        "covered_recall": 1.0,
+        "covered_f1": 0.6206896551724138,
+        "abstention": 0.05,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 3.482600692857003,
+        "p95_seconds": 4.669454699993366
+      },
+      "located": 633,
+      "references": 633,
+      "requests": 598,
+      "input": 726970,
+      "output": 18470,
+      "known_estimate": 0.618516,
+      "unknown_requests": 3,
+      "known_cost_per_attempt": 0.00206172
+    },
+    {
+      "phase": "test",
+      "mode": "C",
+      "n": 300,
+      "confusion": {
+        "include": {
+          "include": 34,
+          "exclude": 15,
+          "uncertain": 6,
+          "failed": 37
+        },
+        "exclude": {
+          "include": 9,
+          "exclude": 133,
+          "uncertain": 10,
+          "failed": 56
+        }
+      },
+      "accuracy": 0.5566666666666666,
+      "precision": 0.7906976744186046,
+      "recall": 0.3695652173913043,
+      "f1": 0.5037037037037037,
+      "coverage": 0.6366666666666667,
+      "covered_accuracy": 0.8743455497382199,
+      "covered_precision": 0.7906976744186046,
+      "covered_recall": 0.6938775510204082,
+      "covered_f1": 0.7391304347826086,
+      "abstention": 0.05333333333333334,
+      "explicit_false_exclusions": 15,
+      "mean_seconds": 5.271468482666727,
+      "p95_seconds": 7.23996679999982,
+      "recall_cluster_ci": [
+        0.23076923076923078,
+        0.5232558139534884
+      ],
+      "natural_draw": {
+        "n": 140,
+        "confusion": {
+          "include": {
+            "include": 6,
+            "exclude": 0,
+            "uncertain": 0,
+            "failed": 3
+          },
+          "exclude": {
+            "include": 7,
+            "exclude": 86,
+            "uncertain": 4,
+            "failed": 34
+          }
+        },
+        "accuracy": 0.6571428571428571,
+        "precision": 0.46153846153846156,
+        "recall": 0.6666666666666666,
+        "f1": 0.5454545454545454,
+        "coverage": 0.7071428571428572,
+        "covered_accuracy": 0.9292929292929293,
+        "covered_precision": 0.46153846153846156,
+        "covered_recall": 1.0,
+        "covered_f1": 0.631578947368421,
+        "abstention": 0.02857142857142857,
+        "explicit_false_exclusions": 0,
+        "mean_seconds": 5.2529046342860966,
+        "p95_seconds": 6.8308846999862
+      },
+      "located": 254,
+      "references": 254,
+      "requests": 812,
+      "input": 1244619,
+      "output": 26654,
+      "known_estimate": 1.0490032,
+      "unknown_requests": 2,
+      "known_cost_per_attempt": 0.0034966773333333333
+    }
+  ],
+  "stability": {
+    "A": {
+      "n": 50,
+      "all_three_agree": 0.82
+    },
+    "B": {
+      "n": 50,
+      "all_three_agree": 0.84
+    },
+    "C": {
+      "n": 50,
+      "all_three_agree": 0.28
+    }
+  },
+  "requests": 3865,
+  "input": 5874473,
+  "output": 143238,
+  "http_status": {
+    "200": 3818,
+    "None": 26,
+    "429": 21
+  },
+  "unknown_requests": 47,
+  "known_estimate": 4.9860544,
+  "unknown_reserve": 0.4545488,
+  "gross_reserve": 37.6877296,
+  "bill_verified": null
+}

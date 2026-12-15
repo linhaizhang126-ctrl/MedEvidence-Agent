@@ -1,0 +1,366 @@
+[
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "uncertain"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "uncertain"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "uncertain"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": null
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": null
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "uncertain"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": null
+  },
+  {
+    "repair": true,
+    "decision": "exclude"
+  },
+  {
+    "repair": true,
+    "decision": "include"
+  }
+]
