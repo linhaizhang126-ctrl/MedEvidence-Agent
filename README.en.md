@@ -6,7 +6,7 @@ MedEvidence-Agent supports title and abstract screening for medical research. Re
 
 ## Latest local milestone: V6.0 (2026-12-22)
 
-V6.0 was frozen locally at commit `4c491f2`. This section reports results from the local V4–V6 implementation; the public runnable source in this repository remains V3.1.0.
+V6.0 was frozen locally at commit `4c491f2`. [Selected V6.0 core source](public-source/v6.0/README.md) is available (34 source and test files). This section reports results from the full local V4–V6 implementation; the runnable root remains V3.1.0 and the excerpt is not a standalone distribution.
 
 - **Screening reliability:** V3 used 25 development records and 500 held-out records from 10 CLEF TAR 2019 topics (278 natural, 222 enriched), with 2,000 outcomes across four same-model strategies. Controlled two-tool screening improved Recall from 44.1% to 72.3% and F1 from 59.7% to 78.0% versus direct prompting. Later PICO-based draft criteria were not part of this comparison.
 - **Feedback ranking:** TF-IDF and class-balanced logistic regression use human-confirmed labels. Two development topics, 8,766 records; one independent test topic, 10,209 records (681 positives). After freezing the policy, five natural cold-start simulations under the same 200-review budget (initial labels included) yielded mean Recall@200: BM25 2.94%, ASReview 3.3 default ELAS u5 12.42%, logistic regression 15.77% (+27.0% relative to ASReview default). This is one independent topic only; WSS@95 was not reached within the extended budget.
