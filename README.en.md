@@ -4,6 +4,17 @@
 
 MedEvidence-Agent supports title and abstract screening for medical research. Researchers set a search query and eligibility criteria, inspect decisions and indexed passages, review records, and export a CSV evidence table.
 
+## Latest local milestone: V6.0 (2026-12-22)
+
+V6.0 was frozen locally at commit `4c491f2`. This section reports results from the local V4–V6 implementation; the public runnable source in this repository remains V3.1.0.
+
+- **Screening reliability:** V3 used 25 development records and 500 held-out records from 10 CLEF TAR 2019 topics (278 natural, 222 enriched), with 2,000 outcomes across four same-model strategies. Controlled two-tool screening improved Recall from 44.1% to 72.3% and F1 from 59.7% to 78.0% versus direct prompting. Later PICO-based draft criteria were not part of this comparison.
+- **Feedback ranking:** TF-IDF and class-balanced logistic regression use human-confirmed labels. Two development topics, 8,766 records; one independent test topic, 10,209 records (681 positives). After freezing the policy, five natural cold-start simulations under the same 200-review budget (initial labels included) yielded mean Recall@200: BM25 2.94%, ASReview 3.3 default ELAS u5 12.42%, logistic regression 15.77% (+27.0% relative to ASReview default). This is one independent topic only; WSS@95 was not reached within the extended budget.
+- **Reliability engineering:** On 200 synthetic records with 100 ms simulated processing delay, four workers increased throughput from 8.06 to 11.48 records/s (+42.4%) versus synchronous execution. All four expected recovery scenarios recovered without loss or duplication of committed records. MCP stdio, RBAC, independent dual review and conflict adjudication were locally exercised.
+- **Observability:** In a three-round paired 32-record offline benchmark, synchronous tracing overhead was 35.6% and buffered export overhead 9.2%, relative to tracing disabled. Buffered spans can be lost before a forced shutdown flush. The full local repository passed 219 regression tests.
+
+This is research screening assistance; the above do not establish clinical production performance or universal superiority. The paid V4 formal A/B comparison was not completed. See the [Chinese results summary](README.md) for the full latest comparison.
+
 ## Product design
 
 The default B pipeline controls two tool stages: read numbered abstract passages and submit a proposed decision with evidence indices. The harness checks the schema, PMID, evidence indices and decision constraints. SQLite stores checkpoints; a bounded retry handles confirmed HTTP 429, with a fresh budget check and an eight-second wait cap. Ambiguous connection failures retain a cost reservation and move the affected record to manual review during recovery. The [diagram](README.md#b-方案与-agent-harness) depicts this path. Deep Agents was evaluated as V3 comparator C2. V3 comparator D applied second review to all records after development selection.
